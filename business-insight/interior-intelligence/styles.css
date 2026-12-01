@@ -188,7 +188,7 @@ a { color: inherit; }
 .tag.grille { color: var(--blue); background: #eef5fa; }
 
 .matrix-wrap { overflow-x: auto; }
-.matrix { width: 100%; border-collapse: collapse; font-size: 11px; min-width: 660px; }
+.matrix { width: 100%; border-collapse: collapse; font-size: 11px; min-width: 660px; table-layout: fixed; }
 .matrix th, .matrix td { border-bottom: 1px solid var(--line); padding: 10px 9px; text-align: center; }
 .matrix th { color: var(--muted); font-weight: 600; background: #f8fafb; }
 .matrix th:first-child, .matrix td:first-child { text-align: left; position: sticky; left: 0; background: #fff; z-index: 2; }

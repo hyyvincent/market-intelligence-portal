@@ -106,7 +106,11 @@ const news = [
   { id:67, company:"消费者趋势", track:"跨行业趋势", type:"消费者偏好", date:"2026-11-03", title:"Porsche用统一数字交互覆盖四个高端车型系列", summary:"新一代PCM将最高五倍算力、AI语音、空间音频、3D导航和完整OTA扩展至911、Taycan、Panamera与Cayenne。消费者体验正从单车型功能堆叠转向跨车型一致、快速响应且持续升级的品牌化座舱。", source:"Porsche Newsroom", url:"https://newsroom.porsche.com/en/2026/products/porsche-new-infotainment-generation-mib4-43640.html" },
   { id:68, company:"麦格纳", track:"综合内饰 / 座椅", type:"经营与战略", date:"2026-11-11", title:"麦格纳提出2030增长与利润率扩张目标", summary:"麦格纳计划到2030年实现高于市场2—4个百分点的有机增长、调整后EBIT率至少提升200个基点、调整后EPS增长15%以上；同时计划在2029年前把数据连接、自动化和AI部署到覆盖约70%销售额的工厂。对内饰与座椅业务而言，竞争将进一步延伸到跨工厂数据标准、自动化复制速度和项目执行质量。", source:"Magna Investor Day", url:"https://www.magna.com/docs/default-source/2026-news---press-releases/magna-news-release_magna-outlines-path-to-turn-enterprise-strength-into-lasting-value-at-investor-day_final.pdf" },
   { id:69, company:"FORVIA", track:"座椅系统", type:"经营与战略", date:"2026-10-19", title:"FORVIA与ANAND完成印度座椅合资公司设立", summary:"Faurecia Anand Seating India已完成设立，FORVIA持50%加1股并保持控制。合资范围覆盖座椅骨架、整椅装配、泡沫、面套及舒适系统，机构件由FORVIA印度全资业务供应；FORVIA目标在五年内取得印度座椅约10%市场份额。", source:"Gabriel India Q2 FY27", url:"https://www.anandgroupindia.com/wp-content/uploads/2026/11/Gabriel-India_Q2FY27-Earnings-Call-Transcript.pdf" },
-  { id:70, company:"消费者趋势", track:"座椅系统 / 跨行业趋势", type:"产品与技术", date:"2026-09-16", title:"Porsche把按摩、座椅振动与空间音频整合为4D体验", summary:"Cayenne Electric前排座椅用16个气囊和6个座椅声学执行器，将按摩、振动、音乐和Mood Modes联动。座椅舒适系统开始从单一功能升级为声学、触觉、气动和软件共同定义的体验模块。", source:"Porsche Newsroom", url:"https://newsroom.porsche.com/en/2026/products/more-individualisation-cayenne-electric-model-year-change-43252.html" }
+  { id:70, company:"消费者趋势", track:"座椅系统 / 跨行业趋势", type:"产品与技术", date:"2026-09-16", title:"Porsche把按摩、座椅振动与空间音频整合为4D体验", summary:"Cayenne Electric前排座椅用16个气囊和6个座椅声学执行器，将按摩、振动、音乐和Mood Modes联动。座椅舒适系统开始从单一功能升级为声学、触觉、气动和软件共同定义的体验模块。", source:"Porsche Newsroom", url:"https://newsroom.porsche.com/en/2026/products/more-individualisation-cayenne-electric-model-year-change-43252.html" },
+  { id:71, company:"继峰股份", track:"座椅系统", type:"客户与车型", date:"2026-11-20", title:"继峰福州再获约12.9亿元前排座椅总成定点", summary:"继峰汽车座椅（福州）获得某头部主机厂前排座椅总成项目，计划2027年3月量产、生命周期5年、预计总金额12.9亿元。客户名称未披露；该定点延续原客户合作，但不构成销售合同，实际收入取决于车型产量。", source:"公司法定公告转述", url:"https://finance.sina.com.cn/stock/bxjj/2026-11-20/doc-inizkqie3996212.shtml" },
+  { id:72, company:"天成自控", track:"座椅系统", type:"客户与车型", date:"2026-11-18", title:"天成自控首次获得某客户乘用车座椅骨架定点", summary:"武汉天成获得国内某知名汽车企业乘用车座椅骨架项目，预计2028年2月量产、生命周期6年、规划配套30万辆。这是公司首次获得该客户项目；客户名称未披露，定点不等同于实质订单。", source:"公司法定公告转述", url:"https://finance.sina.com.cn/stock/estate/integration/2026-11-18/doc-inizeacc6935297.shtml" },
+  { id:73, company:"李尔", track:"座椅系统", type:"产品与技术", date:"2026-11-18", title:"李尔模块化热舒适技术获得PACE奖", summary:"ComfortFlex与ComfortMax模块化热舒适系统获得2026 Automotive News PACE Award。技术方向从单一加热/通风功能转向可按车型和座位配置复用的局部热管理模块，有利于降低平台适配复杂度并提升能效。", source:"Lear", url:"https://www.lear.com/newsroom/lear-wins-2026-automotive-news-pace-award-for-modular-thermal-comfort-technologies" },
+  { id:74, company:"FORVIA", track:"智能座舱 / 跨行业趋势", type:"产品与技术", date:"2026-11-19", title:"FORVIA用视线选择与现有UWB硬件扩展座舱交互", summary:"Gaze & Select Cockpit Engine以视线选择屏幕图标、再用方向盘实体键确认；FORVIA HELLA的软件定义UWB感知则复用数字钥匙硬件扩展安全与便利功能。两项技术体现座舱创新正转向“软件复用既有硬件”和减少分心的多模态确认。", source:"FORVIA HELLA", url:"https://www.hella.com/en/Newsroom/Press-Releases/2026-11-19-FORVIA-Receives-Three-2026-Automotive-News-PACE-Pilot-Recognitions-9976/" }
 ];
 
 const financialResults = [
@@ -137,12 +141,12 @@ const audienceProfiles = {
 
 const audiencePriorities = {
   "销售": [
-    {level:"高", company:"FORVIA / 印度", title:"整椅竞争进入本地合资与全链条交付", why:"FORVIA与ANAND合资范围覆盖骨架、整椅、泡沫、面套和舒适系统，并提出五年约10%市场份额目标，显示印度市场正在形成新的完整座椅竞争平台。", action:"把印度主机厂、现有大众项目、潜在新工厂和本地零部件供应商纳入海外客户地图，评估随中国品牌出海的进入窗口。", newsId:69},
+    {level:"高", company:"继峰 / 天成自控", title:"本土座椅厂继续获得新定点与客户突破", why:"继峰福州新增约12.9亿元前排座椅项目，天成自控首次获得某客户座椅骨架项目，完整座椅与机构件两条竞争线同时扩张。", action:"按客户平台、SOP时间、前排/整椅/骨架范围拆分跟踪，并在报价中提前识别2027—2028年新增产能与供应商切换窗口。", newsId:71},
     {level:"高", company:"隐藏式显示", title:"真材质表面开始承载隐形交互", why:"木饰面与OLED融合说明高端客户可能要求屏幕未启用时完全隐藏，并保留真实材料质感。", action:"联合显示、膜片和饰面伙伴准备隐藏显示样件，明确透过率、热管理和表面耐久边界。", newsId:49},
     {level:"中", company:"GRAMMER", title:"新项目投产成本正在侵蚀利润", why:"美洲项目7月投产后成本高于预期并触发全年盈利下调，反映新定点放量不等于即时盈利。", action:"在客户报价和项目评审中单列爬坡损失、关税与产能利用率敏感性。", newsId:47}
   ],
   "研发": [
-    {level:"高", company:"座椅声学与触觉", title:"座椅舒适系统正在变成多模态体验模块", why:"Porsche把气动按摩、座椅振动、声学执行器和软件场景联动，意味着座椅开发边界正在延伸到音频、触觉算法和整舱体验。", action:"建立气动、振动、音频和软件联调样件，补充NVH、热管理、耐久和不同体型主观评价方法。", newsId:70},
+    {level:"高", company:"李尔 / FORVIA", title:"座椅热舒适与座舱交互转向模块化软件复用", why:"李尔把热舒适能力封装为可复用模块，FORVIA则以视线加实体确认并复用UWB数字钥匙硬件扩展功能，研发竞争由单项硬件转向平台化接口。", action:"建立热舒适模块和多模态交互的统一接口清单，验证能耗、误触、功能安全、材料兼容及跨车型复用边界。", newsId:73},
     {level:"高", company:"Porsche / 消费者趋势", title:"跨车型一致体验取代单车型功能堆叠", why:"高端品牌把统一交互语言、AI语音、空间音频和OTA覆盖到四个车型系列，对硬件响应和品牌一致性提出更高要求。", action:"建立可跨平台复用的中控、门板和音频交互组件，同时保留材料、触感和灯光的品牌差异。", newsId:67},
     {level:"中", company:"智能表面", title:"无运动部件中控适配多种装饰材料", why:"触觉与视觉反馈可跨玻璃、陶瓷、金属、塑料和膜片部署，接口及表面工艺协同成为核心。", action:"建立多材料 HMI 的透光、触觉、耐久、误触与装配验证矩阵。", newsId:46}
   ],
@@ -313,7 +317,7 @@ function App() {
       </div>
       <div className="freshness">
         <div className="freshness-row"><span className="status-dot"></span><strong>近三个月竞争信号已更新</strong></div>
-        <div className="source-note">检索截至：2026-11-16 · 内部使用</div>
+        <div className="source-note">检索截至：2026-12-01 · 内部使用</div>
       </div>
     </header>
 
@@ -381,7 +385,7 @@ function App() {
         </div>
       </section>
 
-      <footer className="footer">当前竞争动态来自企业官网、监管披露、交易所/法定公告、政府项目公示及汽车内饰/座椅专业信息；检索窗口更新至 2026-11-16，公众号和行业转载仅作为发现线索，关键客户、产能与财务关系尽量交叉核验。正式财报按最新披露追溯，初步业绩与正式财报分开标注。股市行情在打开页面时自动请求最近数据，并保留最近完整交易日缓存。车型产量、客户配套量与市场份额模块按需求暂不显示。</footer>
+      <footer className="footer">当前竞争动态来自企业官网、监管披露、交易所/法定公告、政府项目公示及汽车内饰/座椅专业信息；检索窗口更新至 2026-12-01，公众号和行业转载仅作为发现线索，关键客户、产能与财务关系尽量交叉核验。正式财报按最新披露追溯，初步业绩与正式财报分开标注。股市行情在打开页面时自动请求最近数据，并保留最近完整交易日缓存。车型产量、客户配套量与市场份额模块按需求暂不显示。</footer>
     </main>
 
     <div className={`drawer-backdrop ${selected?"open":""}`} onClick={()=>setSelected(null)}></div>
