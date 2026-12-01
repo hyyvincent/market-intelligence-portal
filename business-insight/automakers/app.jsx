@@ -4,11 +4,11 @@ const FINANCIALS = [
   {company:"比亚迪",region:"中国集团",period:"2026 9M",revenue:"¥566.30bn",growth:"+0.01%",profit:"归母净利 ¥22.34bn",margin:"3.95%*",profitGrowth:"-4.24%",cash:"经营现金流 ¥54.47bn",view:"前三季度收入基本持平、归母利润小幅下降；经营现金流同比增长33.4%，三季度利润同比恢复增长。",url:"https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF",fresh:"2026-10-29"},
   {company:"上汽集团",region:"中国集团",period:"2026 9M",revenue:"¥449.62bn",growth:"-2.52%",profit:"归母净利 ¥5.64bn",margin:"1.25%*",profitGrowth:"-30.4%",cash:"经营现金流 ¥56.30bn",view:"前三季度收入与归母利润下降，但经营现金流同比增长76.3%；自主品牌仍是结构改善重点。",url:"https://www.saicmotor.com/chinese/tzzgx/jbqk/cwsj/index.shtml",fresh:"2026-10-30"},
   {company:"蔚来",region:"中国新势力",period:"2026 Q2",revenue:"¥32.14bn",growth:"+69.1%",profit:"归母净亏损 ¥0.72bn",margin:"毛利率 18.4%",profitGrowth:"亏损收窄86.0%",cash:"经营现金流为正（金额未列）",view:"三品牌交付推动收入增长，调整后净利润转正；GAAP口径仍为小幅亏损。",url:"https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-second-quarter-2026-financial-results/",fresh:"2026-09-01"},
-  {company:"理想汽车",region:"中国新势力",period:"2026 Q2",revenue:"¥25.7bn",growth:"-15.1%",profit:"净亏损 ¥1.7bn",margin:"毛利率 11.0%",profitGrowth:"由盈转亏",cash:"经营现金流 ¥0.02bn",view:"收入同比下降且仍亏损，但毛利率和经营现金流较一季度明显改善。",url:"https://ir.lixiang.com/zh-hant/news-releases/news-release-details/li-auto-inc-announces-unaudited-second-quarter-2026-financial",fresh:"2026-08-26"},
-  {company:"小鹏汽车",region:"中国新势力",period:"2026 H1",revenue:"¥32.78bn",growth:"-3.8%",profit:"归母净亏损 ¥3.12bn",margin:"毛利率 20.6%",profitGrowth:"亏损扩大173.7%",cash:"经营现金流 -¥11.72bn",view:"毛利率升至20.6%，但交付下降、研发投入增加，归母亏损扩大且经营现金流净流出。",url:"https://www.sec.gov/Archives/edgar/data/1810997/000119312526364050/d75446dex992.htm",fresh:"2026-08-24"},
+  {company:"理想汽车",region:"中国新势力",period:"2026 Q3",revenue:"¥28.83bn",growth:"+5.4%",profit:"净亏损 ¥0.31bn",margin:"毛利率 16.7%",profitGrowth:"亏损收窄50.4%",cash:"经营现金流 ¥3.23bn",view:"收入恢复同比增长，毛利率较二季度回升5.7个百分点，净亏损显著收窄且经营现金流转强。",url:"https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-announces-unaudited-third-quarter-2026-financial",fresh:"2026-11-25"},
+  {company:"小鹏汽车",region:"中国新势力",period:"2026 Q3",revenue:"¥24.28bn",growth:"+19.1%",profit:"归母净亏损 ¥0.87bn",margin:"毛利率 18.9%",profitGrowth:"亏损扩大127.9%",cash:"季度现金流未披露",view:"收入同比增长、亏损环比收窄35.1%；毛利率环比下降1.8个百分点，现金头寸继续增加。",url:"https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-third-quarter-2026-unaudited-financial-results",fresh:"2026-11-16"},
   {company:"宝马集团",region:"海外母公司",period:"2026 H1",revenue:"€62.27bn",growth:"-8.0%",profit:"税前利润 €4.05bn",margin:"税前利润率 6.5%",profitGrowth:"-29.4%",cash:"汽车业务自由现金流 €1.29bn",view:"中国需求和关税拖累盈利；库存上升令汽车业务自由现金流同比下降。",url:"https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2026/q2/BMW_Q2-2026-EN.pdf",fresh:"2026-07-30"},
   {company:"梅赛德斯-奔驰集团",region:"海外母公司",period:"2026 Q3",revenue:"€30.70bn",growth:"-4.4%",profit:"净利润 €1.52bn",margin:"净利率 5.0%*",profitGrowth:"+27.7%",cash:"工业业务自由现金流 €0.17bn",view:"报告EBIT受较低调整项推动增长，但调整后EBIT同比下降15%；中国市场与库存仍是主要压力。",url:"https://group.mercedes-benz.com/q3-2026/en/",fresh:"2026-10-28"},
-  {company:"小米集团",region:"中国新势力",period:"2026 Q2",revenue:"¥108.92bn",growth:"-6.1%",profit:"调整后净利 ¥6.22bn",margin:"集团毛利率 19.8%",profitGrowth:"-42.6%",cash:"经营现金流 ¥3.84bn",view:"智能电动汽车及AI等创新业务收入249亿元；集团指标不等同于汽车业务指标。",url:"https://ir.mi.com/static-files/bdeea0b9-246c-45be-8cb4-ab4faaddf80a",fresh:"2026-08-18"}
+  {company:"小米集团",region:"中国新势力",period:"2026 Q3",revenue:"¥107.24bn",growth:"-5.2%",profit:"调整后净利 ¥4.88bn",margin:"集团毛利率 20.2%",profitGrowth:"-56.8%",cash:"经营现金流 -¥23.03bn",view:"新能源车、AI及创新业务收入238.8亿元；集团经营现金流受库存增加影响转为净流出，集团指标不等同于汽车业务指标。",url:"https://ir.mi.com/static-files/e0d8d0c0-ee3e-40b3-9c2c-b31833e2abc9",fresh:"2026-11-24"}
 ];
 
 const MORE_FINANCIALS = [
@@ -42,10 +42,10 @@ const SORTED_FINANCIALS = [...ALL_FINANCIALS].sort((a,b)=>{
   return ac===bc?0:ac?-1:1;
 });
 const CASH_RESERVES = {
-  "理想汽车":"现金头寸 ¥87.5bn",
+  "理想汽车":"现金头寸 ¥88.2bn",
   "蔚来":"现金及现金等价物、受限现金、短期投资和长期定期存款 ¥56.7bn",
-  "小米集团":"现金储备 ¥219.3bn",
-  "小鹏汽车":"现金头寸 ¥40.48bn",
+  "小米集团":"现金储备 ¥196.9bn",
+  "小鹏汽车":"现金头寸 ¥45.41bn",
   "比亚迪":"货币资金 ¥58.74bn",
   "上汽集团":"货币资金 ¥144.27bn",
   "长安汽车":"货币资金 ¥39.65bn",
@@ -73,7 +73,7 @@ const CASH_RESERVES = {
 const CORPORATE_UPDATES = {
   "理想汽车":{sales:"10月交付29,025辆；累计交付186.27万辆",capital:"芯片业务宣布股权融资",management:"未见核心高管重大变动",source:"2026-11-01",flags:["sales","capital"]},
   "蔚来":{sales:"10月交付34,246辆；1-10月334,547辆，同比+38.5%",capital:"吉利以换电资产+¥0.64bn认购蔚来能源；蔚来中国拟持浩瀚能源10%",management:"未见核心高管重大变动",source:"2026-11-01",flags:["sales","capital"]},
-  "小米集团":{sales:"10月交付超50,000辆",capital:"未见汽车业务重大股权变动",management:"未见核心高管重大变动",source:"2026-11-01",flags:["sales"]},
+  "小米集团":{sales:"10月交付超50,000辆",capital:"年初至11月19日回购4.315亿股，金额约HK$13.1bn",management:"未见核心高管重大变动",source:"2026-11-24",flags:["sales","capital"]},
   "小鹏汽车":{sales:"10月交付50,237辆，同比+20%、环比+22%；海外13,326辆",capital:"未见重大股权或融资变动",management:"未见核心高管重大变动",source:"2026-10-31",flags:["sales"]},
   "比亚迪":{sales:"10月新能源车销量490,168辆，同比+11.0%；1-10月362.17万辆",capital:"未见重大股权或融资变动",management:"未见核心高管重大变动",source:"2026-11-01",flags:["sales"]},
   "上汽集团":{sales:"10月整车430,018辆，同比-5.3%；自主品牌33.5万辆，同比+9.7%",capital:"未见重大股权变动",management:"副总裁杨晓东辞职，11月6日起不再任职",source:"2026-11-06",flags:["sales","management"]},
@@ -202,7 +202,7 @@ function App(){
  React.useEffect(()=>{try{const cached=JSON.parse(localStorage.getItem("vehicle-financial-market-quotes-v1")||"null");if(cached)setQuotes(current=>({...current,...cached}))}catch(error){}refreshMarketQuotes()},[refreshMarketQuotes]);
  const filtered=SORTED_STOCKS.filter(s=>scope==="全部"||(scope==="中国上市主体"&&CHINA_STOCK_NAMES.has(s.name))||(scope==="海外母公司"&&!CHINA_STOCK_NAMES.has(s.name)));
  return <div className="shell">
-  <header><div><div className="eyebrow">CHINA PASSENGER VEHICLE FINANCIAL DASHBOARD</div><h1>中国乘用车企业财报与资本市场看板</h1><p>中国本土车企 · 新势力 · 在华合资车企海外母公司</p></div><div className="meta"><strong><i></i>数据核验至 2026-11-16</strong><span>内部研究 · 原始披露可追溯</span></div></header>
+  <header><div><div className="eyebrow">CHINA PASSENGER VEHICLE FINANCIAL DASHBOARD</div><h1>中国乘用车企业财报与资本市场看板</h1><p>中国本土车企 · 新势力 · 在华合资车企海外母公司</p></div><div className="meta"><strong><i></i>数据核验至 2026-12-01</strong><span>内部研究 · 原始披露可追溯</span></div></header>
   <main>
    <section className="summary"><div><span>财报覆盖企业</span><strong>{SORTED_FINANCIALS.length}</strong></div><div><span>全部显示</span><strong>{SORTED_FINANCIALS.length}</strong></div><div><span>上市主体</span><strong>{SORTED_STOCKS.length}</strong></div><div><span>覆盖市场</span><strong>7</strong></div></section>
    <section className="panel"><div className="panel-head"><div><b>01</b><h2>最新业绩与财报关键指标</h2><p>财务、销量、资本与高管动态 · 醒目标记仅用于正式披露的重要变化</p></div><span>{SORTED_FINANCIALS.length} 家全部显示</span></div>
