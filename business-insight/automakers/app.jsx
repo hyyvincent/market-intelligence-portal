@@ -3,7 +3,7 @@ const FINANCIALS = [
   {company:"特斯拉",region:"海外母公司",period:"2026 Q3",revenue:"$28.05bn",growth:"持平",profit:"归母净利 $0.79bn",margin:"经营利润率 2.6%",profitGrowth:"-42.7%",cash:"经营现金流 $6.26bn",view:"交付创阶段高位、毛利率环比改善，但AI、机器人与新产能投入令经营利润同比下降。",url:"https://ir.tesla.com/press-release/tesla-releases-third-quarter-2026-financial-results",fresh:"2026-10-21"},
   {company:"比亚迪",region:"中国集团",period:"2026 9M",revenue:"¥566.30bn",growth:"+0.01%",profit:"归母净利 ¥22.34bn",margin:"3.95%*",profitGrowth:"-4.24%",cash:"经营现金流 ¥54.47bn",view:"前三季度收入基本持平、归母利润小幅下降；经营现金流同比增长33.4%，三季度利润同比恢复增长。",url:"https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF",fresh:"2026-10-29"},
   {company:"上汽集团",region:"中国集团",period:"2026 9M",revenue:"¥449.62bn",growth:"-2.52%",profit:"归母净利 ¥5.64bn",margin:"1.25%*",profitGrowth:"-30.4%",cash:"经营现金流 ¥56.30bn",view:"前三季度收入与归母利润下降，但经营现金流同比增长76.3%；自主品牌仍是结构改善重点。",url:"https://www.saicmotor.com/chinese/tzzgx/jbqk/cwsj/index.shtml",fresh:"2026-10-30"},
-  {company:"蔚来",region:"中国新势力",period:"2026 Q2",revenue:"¥32.14bn",growth:"+69.1%",profit:"归母净亏损 ¥0.72bn",margin:"毛利率 18.4%",profitGrowth:"亏损收窄86.0%",cash:"经营现金流为正（金额未列）",view:"三品牌交付推动收入增长，调整后净利润转正；GAAP口径仍为小幅亏损。",url:"https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-second-quarter-2026-financial-results/",fresh:"2026-09-01"},
+  {company:"蔚来",region:"中国新势力",period:"2026 Q3",revenue:"¥33.95bn",growth:"+55.8%",profit:"归母净亏损 ¥0.23bn",margin:"毛利率 17.2%",profitGrowth:"亏损收窄93.8%",cash:"经营现金流为正（金额未列）",view:"交付与产品组合推动收入和毛利增长；调整后经营利润与净利润为正，GAAP归母亏损大幅收窄。",url:"https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120102891_c.pdf",fresh:"2026-12-01"},
   {company:"理想汽车",region:"中国新势力",period:"2026 Q3",revenue:"¥28.83bn",growth:"+5.4%",profit:"净亏损 ¥0.31bn",margin:"毛利率 16.7%",profitGrowth:"亏损收窄50.4%",cash:"经营现金流 ¥3.23bn",view:"收入恢复同比增长，毛利率较二季度回升5.7个百分点，净亏损显著收窄且经营现金流转强。",url:"https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-announces-unaudited-third-quarter-2026-financial",fresh:"2026-11-25"},
   {company:"小鹏汽车",region:"中国新势力",period:"2026 Q3",revenue:"¥24.28bn",growth:"+19.1%",profit:"归母净亏损 ¥0.87bn",margin:"毛利率 18.9%",profitGrowth:"亏损扩大127.9%",cash:"季度现金流未披露",view:"收入同比增长、亏损环比收窄35.1%；毛利率环比下降1.8个百分点，现金头寸继续增加。",url:"https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-third-quarter-2026-unaudited-financial-results",fresh:"2026-11-16"},
   {company:"宝马集团",region:"海外母公司",period:"2026 H1",revenue:"€62.27bn",growth:"-8.0%",profit:"税前利润 €4.05bn",margin:"税前利润率 6.5%",profitGrowth:"-29.4%",cash:"汽车业务自由现金流 €1.29bn",view:"中国需求和关税拖累盈利；库存上升令汽车业务自由现金流同比下降。",url:"https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2026/q2/BMW_Q2-2026-EN.pdf",fresh:"2026-07-30"},
@@ -43,7 +43,7 @@ const SORTED_FINANCIALS = [...ALL_FINANCIALS].sort((a,b)=>{
 });
 const CASH_RESERVES = {
   "理想汽车":"现金头寸 ¥88.2bn",
-  "蔚来":"现金及现金等价物、受限现金、短期投资和长期定期存款 ¥56.7bn",
+  "蔚来":"现金及现金等价物、受限现金、短期投资和长期定期存款 ¥63.0bn",
   "小米集团":"现金储备 ¥196.9bn",
   "小鹏汽车":"现金头寸 ¥45.41bn",
   "比亚迪":"货币资金 ¥58.74bn",
