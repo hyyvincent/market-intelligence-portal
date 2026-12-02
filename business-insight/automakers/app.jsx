@@ -72,7 +72,7 @@ const CASH_RESERVES = {
 };
 const CORPORATE_UPDATES = {
   "理想汽车":{sales:"11月交付45,250辆；累计交付190.79万辆",capital:"芯片业务宣布股权融资",management:"未见核心高管重大变动",source:"2026-12-01",flags:["sales","capital"]},
-  "蔚来":{sales:"11月交付34,323辆；1-11月368,870辆，同比+32.7%",capital:"吉利以换电资产+¥0.64bn认购蔚来能源；蔚来中国拟持浩瀚能源10%",management:"未见核心高管重大变动",source:"2026-11-30",flags:["sales","capital"]},
+  "蔚来":{sales:"11月交付34,323辆；1-11月368,870辆，同比+32.7%",capital:"吉利以换电资产+¥0.64bn认购蔚来能源；蔚来中国拟持浩瀚能源10%",management:"未见核心高管重大变动",source:"2026-12-01",flags:["sales","capital"]},
   "小米集团":{sales:"11月交付超50,000辆，连续两月超5万辆",capital:"年初至11月19日回购4.315亿股，金额约HK$13.1bn",management:"未见核心高管重大变动",source:"2026-12-01",flags:["sales","capital"]},
   "小鹏汽车":{sales:"11月交付60,041辆，同比+63%、环比+20%，创月度新高",capital:"未见重大股权或融资变动",management:"未见核心高管重大变动",source:"2026-11-30",flags:["sales"]},
   "比亚迪":{sales:"10月新能源车销量490,168辆，同比+11.0%；1-10月362.17万辆",capital:"未见重大股权或融资变动",management:"未见核心高管重大变动",source:"2026-11-01",flags:["sales"]},
