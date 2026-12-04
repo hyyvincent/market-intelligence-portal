@@ -153,10 +153,10 @@
     const PROP_COLORS = { Conventional:"#C4DAEC", Electric:"#005195", "Plug-in Hybrid":"#667799", Hybrid:"#23845a" };
     const NEV_PROPULSION_SET = new Set(["Electric","Plug-in Hybrid"]);
     const PROPULSION_ORDER = ["Conventional","Hybrid","Plug-in Hybrid","Electric"];
-    const PROPULSION_SYSTEM_ORDER = ["FCEV","BEV","REEV","PHEV","HEV","MHEV 48V","ICE"];
+    const PROPULSION_SYSTEM_ORDER = ["FCEV","BEV","REEV","PHEV","HEV","MHEV","ICE"];
     const PROPULSION_SYSTEM_COLORS = {
       BEV:"#005195", REEV:"#0f766e", PHEV:"#667799", HEV:"#23845a",
-      "MHEV 48V":"#8aa6bf", ICE:"#C4DAEC", FCEV:"#c8352e"
+      MHEV:"#8aa6bf", ICE:"#C4DAEC", FCEV:"#c8352e"
     };
     const ENERGY_TYPE_ORDER = ["New energy vehicles","Fuel-powered vehicles"];
     const ENERGY_TYPE_COLORS = {"New energy vehicles":"#005195","Fuel-powered vehicles":"#C4DAEC"};
@@ -255,7 +255,7 @@
     }
     function propulsionSystemGroup(value){
       const system=clean(value);
-      if(system==="MHEV") return "MHEV 48V";
+      if(system==="MHEV") return "MHEV";
       if(system==="ICE") return "ICE";
       return PROPULSION_SYSTEM_ORDER.includes(system) ? system : null;
     }
