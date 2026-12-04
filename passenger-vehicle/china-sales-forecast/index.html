@@ -252,6 +252,36 @@
       if (abs >= 1e3) return (n/1e3).toFixed(abs >= 1e5 ? 0 : 1) + "k";
       return Math.round(n).toLocaleString();
     };
+    const trimAxisNumber = n => Number(n.toFixed(2)).toString();
+    const formatAxisTick = n => {
+      if (!isFinite(n)) return "-";
+      const abs = Math.abs(n);
+      if (abs >= 1e6) return trimAxisNumber(n/1e6) + "M";
+      if (abs >= 1e3) return trimAxisNumber(n/1e3) + "k";
+      return Number.isInteger(n) ? n.toLocaleString() : trimAxisNumber(n);
+    };
+    function niceVolumeAxis(maxValue) {
+      const peak = Math.max(0, Number(maxValue) || 0);
+      if (peak === 0) return { max:5, step:1, ticks:[0,1,2,3,4,5] };
+      const exponent = Math.floor(Math.log10(peak));
+      const candidates = [];
+      for (let exp=exponent-3; exp<=exponent+1; exp++) {
+        [1,2,2.5,5].forEach(base => {
+          const step = base * Math.pow(10, exp);
+          const intervals = Math.ceil(peak / step);
+          const max = intervals * step;
+          const headroom = (max - peak) / max;
+          if (intervals >= 4 && intervals <= 7 && headroom <= 0.22) {
+            const score = Math.abs(headroom-0.10) + Math.abs(intervals-6)*0.012 + (base===2.5 ? 0.006 : 0);
+            candidates.push({ max, step, intervals, score });
+          }
+        });
+      }
+      const axis = candidates.sort((a,b)=>a.score-b.score || a.step-b.step)[0];
+      const fallbackStep = Math.pow(10, exponent);
+      const resolved = axis || { step:fallbackStep, intervals:Math.ceil(peak/fallbackStep), max:Math.ceil(peak/fallbackStep)*fallbackStep };
+      return { max:resolved.max, step:resolved.step, ticks:Array.from({length:resolved.intervals+1}, (_,i)=>i*resolved.step) };
+    }
     const pct = n => isFinite(n) ? (n*100).toFixed(n >= .1 ? 1 : 2) + "%" : "-";
     const tip = (...parts) => escapeHtml(parts.filter(Boolean).join("\n"));
     const val = (r,y) => Number(r[String(y)] || 0);
@@ -369,14 +399,15 @@
     function renderTrend(rows) {
       const agg = aggregateByPropClass(rows);
       const totals = YEARS.map(y => agg["Fuel-powered vehicles"][y] + agg["New energy vehicles"][y]);
-      const max = Math.max(1, ...totals);
+      const axis = niceVolumeAxis(Math.max(0, ...totals));
+      const max = axis.max;
       const w = 760, h = 330, ml = 54, mr = 18, mt = 18, mb = 42;
       const chartW = w-ml-mr, chartH = h-mt-mb, barW = Math.min(54, chartW/YEARS.length*.52);
       const xStep = chartW / YEARS.length;
       let svg = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Sales forecast trend">`;
-      [0,.25,.5,.75,1].forEach(t => {
-        const y = mt + chartH*(1-t);
-        svg += `<line x1="${ml}" y1="${y}" x2="${w-mr}" y2="${y}" stroke="#e6edf3"/><text x="${ml-10}" y="${y+4}" text-anchor="end" font-size="11" fill="#647184">${fmt(max*t)}</text>`;
+      axis.ticks.forEach(tick => {
+        const y = mt + chartH*(1-tick/max);
+        svg += `<line x1="${ml}" y1="${y}" x2="${w-mr}" y2="${y}" stroke="#e6edf3"/><text x="${ml-10}" y="${y+4}" text-anchor="end" font-size="11" fill="#647184">${formatAxisTick(tick)}</text>`;
       });
       YEARS.forEach((year,i) => {
         const x = ml + i*xStep + xStep/2 - barW/2;
@@ -424,10 +455,11 @@
       const agg = aggregateByPriceBand(rows);
       const bands = PRICE_BANDS.slice(1).map(([value]) => value).filter(b => YEARS.some(y => (agg.get(b)?.[y] || 0) > 0));
       const totals = Object.fromEntries(YEARS.map(y => [y, bands.reduce((s,b)=>s+(agg.get(b)?.[y] || 0),0)]));
-      const max = Math.max(1, ...Object.values(totals));
+      const axis = niceVolumeAxis(Math.max(0, ...Object.values(totals)));
+      const max = axis.max;
       const w=760,h=330, ml=54, mr=18, mt=18, mb=42, chartW=w-ml-mr, chartH=h-mt-mb, barW=Math.min(54, chartW/YEARS.length*.52), step=chartW/YEARS.length;
       let svg=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Price band mix">`;
-      [0,.25,.5,.75,1].forEach(t=>{const y=mt+chartH*(1-t);svg+=`<line x1="${ml}" y1="${y}" x2="${w-mr}" y2="${y}" stroke="#e6edf3"/><text x="${ml-10}" y="${y+4}" text-anchor="end" font-size="11" fill="#647184">${fmt(max*t)}</text>`});
+      axis.ticks.forEach(tick=>{const y=mt+chartH*(1-tick/max);svg+=`<line x1="${ml}" y1="${y}" x2="${w-mr}" y2="${y}" stroke="#e6edf3"/><text x="${ml-10}" y="${y+4}" text-anchor="end" font-size="11" fill="#647184">${formatAxisTick(tick)}</text>`});
       YEARS.forEach((year,i)=>{
         const x=ml+i*step+step/2-barW/2; let yBase=mt+chartH;
         bands.forEach(band=>{
@@ -471,14 +503,15 @@
       const focusYear = Number(selected("yearFilter") || 2031);
       const cats = aggregateTopCategories(rows, field, focusYear, 7);
       const totals = YEARS.map(y => cats.reduce((s,c)=>s+(c.obj[y]||0),0));
-      const max = Math.max(1, ...totals);
+      const axis = niceVolumeAxis(Math.max(0, ...totals));
+      const max = axis.max;
       const w = 760, h = 330, ml = 54, mr = 18, mt = 18, mb = 42;
       const chartW = w-ml-mr, chartH = h-mt-mb, barW = Math.min(54, chartW/YEARS.length*.52);
       const step = chartW / YEARS.length;
       let svg = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${escapeHtml(field)} trend">`;
-      [0,.25,.5,.75,1].forEach(t => {
-        const y = mt + chartH*(1-t);
-        svg += `<line x1="${ml}" y1="${y}" x2="${w-mr}" y2="${y}" stroke="#e6edf3"/><text x="${ml-10}" y="${y+4}" text-anchor="end" font-size="11" fill="#647184">${fmt(max*t)}</text>`;
+      axis.ticks.forEach(tick => {
+        const y = mt + chartH*(1-tick/max);
+        svg += `<line x1="${ml}" y1="${y}" x2="${w-mr}" y2="${y}" stroke="#e6edf3"/><text x="${ml-10}" y="${y+4}" text-anchor="end" font-size="11" fill="#647184">${formatAxisTick(tick)}</text>`;
       });
       YEARS.forEach((year,i) => {
         const x = ml + i*step + step/2 - barW/2;
