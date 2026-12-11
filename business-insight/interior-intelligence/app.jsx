@@ -1,7 +1,8 @@
 const companies = [
   { id:"yanfeng", track:"综合内饰 / 座椅", name:"延锋", en:"Yanfeng", listed:false, region:"中国", vehicleSegments:["乘用车"], customers:"覆盖中国主要整车集团及全球主流汽车制造商", products:["副仪表板","门板","内饰总成","金属扬声器罩","新材料","座椅扶手","乘用车座椅"], note:"具备整椅、骨架、机构件、泡沫、软饰及扶手能力，作为内饰与座椅一体化竞争对手监控。", url:"https://www.yanfeng.com/en/seating" },
   { id:"xinquan", track:"综合内饰", name:"新泉", en:"Xinquan", listed:true, ticker:"603179.SH", region:"中国", products:["仪表板","门板","内饰总成"], note:"上市主体与各生产基地分层监控。", url:"https://www.sse.com.cn/" },
-  { id:"forvia", track:"综合内饰 / 座椅", name:"佛吉亚", en:"FORVIA / Faurecia", listed:true, ticker:"FRVIA.PA", region:"法国", vehicleSegments:["乘用车"], customers:"全球主流整车厂", products:["副仪表板","门板","新材料","乘用车座椅"], note:"佛吉亚作为 FORVIA 集团别名与业务标签；Seating 与 Interiors 分业务监控，新闻和财务不重复累计。", url:"https://www.forvia.com/en/forvia-hella/divisions/seating" },
+  { id:"forvia", track:"座椅系统 / 智能座舱", name:"佛吉亚 / FORVIA", en:"FORVIA / Faurecia", listed:true, ticker:"FRVIA.PA", region:"法国", vehicleSegments:["乘用车","商用车"], customers:"全球主流整车厂", products:["乘用车座椅","商用车座椅","座椅机构件","舒适系统"], note:"2026年11月完成全球内饰业务出售后，FORVIA在本看板主要按座椅、电子、照明和舒适系统监控；不再把已剥离的仪表板、门板和副仪表板业务计入FORVIA。", url:"https://www.forvia.com/en/forvia-hella/divisions/seating" },
+  { id:"enteor", track:"综合内饰", name:"ENTEOR", en:"Enteor Automotive Interiors", listed:false, region:"全球 / Apollo基金", vehicleSegments:["乘用车"], customers:"服务30多家整车厂和60多个汽车品牌", products:["副仪表板","门板","内饰总成","仪表板","新材料"], note:"原FORVIA Interiors于2026年11月30日完成出售后独立运营；拥有56个主要工厂和10个研发中心。FORVIA在中国两家合资公司权益预计2027年上半年另行交割，暂单独跟踪。", url:"https://www.enteor.com/" },
   { id:"antolin", track:"综合内饰", name:"安通林", en:"Antolin", listed:false, region:"西班牙", products:["门板","内饰总成","新材料"], note:"追踪集团、中国业务主体、照明电子化内饰与新材料。", url:"https://www.antolin.com/en/financial-info-home" },
   { id:"lear", track:"综合内饰 / 座椅", name:"李尔", en:"Lear", listed:true, ticker:"LEA.N", region:"美国", vehicleSegments:["乘用车"], customers:"2026年披露中国完整座椅定点包括北汽、东风和吉利", products:["座椅扶手","内饰总成","乘用车座椅"], note:"全球完整座椅、骨架、面套、舒适系统供应商；只保留与座椅、扶手及相关内饰业务有关的集团动态。", url:"https://www.lear.com/technology/seating" },
   { id:"huaxiang", track:"综合内饰", name:"宁波华翔", en:"Ningbo Huaxiang", listed:true, ticker:"002048.SZ", region:"中国", products:["门板","内饰总成","新材料"], note:"集团与关联子公司、国内外客户项目分别记录。", url:"https://www.cninfo.com.cn/" },
@@ -22,7 +23,7 @@ const companies = [
   { id:"tachi_s", track:"座椅系统", name:"泰极爱思", en:"TACHI-S", listed:true, ticker:"7239.T", region:"日本", vehicleSegments:["乘用车","商用车"], customers:"丰田、日产、本田、三菱、马自达、雷诺及日野", products:["乘用车座椅","商用车座椅","座椅机构件","面套"], note:"独立整椅制造商，从开发到生产一体化，覆盖微型车、豪华车和卡车。", url:"https://www.tachi-s.co.jp/en/product/" },
   { id:"jifeng_seating", track:"座椅系统", name:"继峰 / GRAMMER", en:"Jifeng Seating / GRAMMER", listed:true, ticker:"603997.SH", region:"中国 / 德国", vehicleSegments:["乘用车","商用车"], customers:"乘用车覆盖理想、蔚来、奥迪、宝马、大众等；商用车覆盖卡车、工程机械、客车及轨交客户", products:["乘用车座椅","商用车座椅","座椅扶手","座椅头枕","中控系统"], note:"乘用车整椅与格拉默商用车座椅并行监控，集团财务和股票仅按继峰股份主体计算一次。", url:"https://www.jfseat.com/" },
   { id:"tenchen", track:"座椅系统", name:"天成自控", en:"Zhejiang Tenchen Controls", listed:true, ticker:"603085.SH", region:"中国", vehicleSegments:["乘用车","商用车"], customers:"乘用车进入上汽、北汽、东风、奇瑞、江淮、比亚迪等体系；商用车覆盖一汽、东风、重汽、福田戴姆勒、江淮、陕汽、宇通", products:["乘用车座椅","商用车座椅","工程机械座椅","座椅机构件"], note:"国产整椅重点追踪对象，业务横跨乘用车、商用车、工程机械和航空座椅。", url:"https://www.tenchen.com/?m=aboutus" },
-  { id:"shuangying", track:"座椅系统", name:"广西双英", en:"Guangxi Shuangying", listed:false, region:"中国", vehicleSegments:["乘用车"], customers:"比亚迪、小米、上汽通用五菱、东风柳汽、吉利、长城、长安、问界等", products:["乘用车座椅","座椅骨架","仪表板","门板","副仪表板"], note:"中国新兴整椅与内外饰一体化供应商，拥有多地生产基地；重点追踪IPO、外部客户和座椅产能扩张。", url:"https://www.syjt.com/about.html" },
+  { id:"shuangying", track:"综合内饰 / 座椅", name:"双英集团", en:"Guangxi Shuangying", listed:true, ticker:"920059.BJ", region:"中国", vehicleSegments:["乘用车"], customers:"比亚迪、小米、上汽通用五菱、东风柳汽、吉利、长城、长安、问界等", products:["乘用车座椅","座椅骨架","仪表板","门板","副仪表板"], note:"2026年8月19日在北交所上市；中国本土整椅与内外饰一体化供应商，重点跟踪募投项目、外部客户、座椅产能和上市后盈利质量。", url:"https://www.bse.cn/disclosure/2026/2026-08-17/1786957450_204041.pdf" },
   { id:"isri", track:"座椅系统", name:"伊思灵豪森", en:"ISRINGHAUSEN / ISRI", listed:false, region:"德国", vehicleSegments:["商用车"], customers:"DAF、Daimler Truck、一汽、日野、依维柯、MAN、PACCAR、斯堪尼亚、沃尔沃等", products:["商用车座椅","卡车座椅","客车座椅","工程机械座椅"], note:"商用车驾驶员座椅专业厂；中国通过伊思灵华泰布局卡车、客车和工程机械座椅。", url:"https://www.isri.com/en/our-products/references" },
   { id:"cvg", track:"座椅系统", name:"CVG / KAB", en:"Commercial Vehicle Group / KAB", listed:true, ticker:"CVGI.O", region:"美国 / 英国", vehicleSegments:["商用车"], customers:"卡车、轻型商用车、工程机械、农业及军用车辆制造商与售后市场", products:["商用车座椅","工程机械座椅","驾驶室系统"], note:"以KAB和Stratos品牌覆盖商用车与工作车辆座椅，重点追踪平台整合和区域客户。", url:"https://cvgrp.com/products/seats-seating-systems/" },
   { id:"zhuojun", track:"座椅系统", name:"卓骏控股", en:"Zhuojun Holdings", listed:false, region:"中国", vehicleSegments:["乘用车"], customers:"公开确认配套理想ONE、L8、L9等车型", products:["乘用车座椅","座椅骨架","舒适系统","泡沫与面套","座舱电子"], note:"本土新兴整椅厂，提供从概念、研发、量产到售后的全生命周期服务；常州基地已形成整椅、骨架、发泡和面套能力。", url:"https://www.zhuojun.com/" },
@@ -110,7 +111,12 @@ const news = [
   { id:71, company:"继峰股份", track:"座椅系统", type:"客户与车型", date:"2026-11-20", title:"继峰福州再获约12.9亿元前排座椅总成定点", summary:"继峰汽车座椅（福州）获得某头部主机厂前排座椅总成项目，计划2027年3月量产、生命周期5年、预计总金额12.9亿元。客户名称未披露；该定点延续原客户合作，但不构成销售合同，实际收入取决于车型产量。", source:"公司法定公告转述", url:"https://finance.sina.com.cn/stock/bxjj/2026-11-20/doc-inizkqie3996212.shtml" },
   { id:72, company:"天成自控", track:"座椅系统", type:"客户与车型", date:"2026-11-18", title:"天成自控首次获得某客户乘用车座椅骨架定点", summary:"武汉天成获得国内某知名汽车企业乘用车座椅骨架项目，预计2028年2月量产、生命周期6年、规划配套30万辆。这是公司首次获得该客户项目；客户名称未披露，定点不等同于实质订单。", source:"公司法定公告转述", url:"https://finance.sina.com.cn/stock/estate/integration/2026-11-18/doc-inizeacc6935297.shtml" },
   { id:73, company:"李尔", track:"座椅系统", type:"产品与技术", date:"2026-11-18", title:"李尔模块化热舒适技术获得PACE奖", summary:"ComfortFlex与ComfortMax模块化热舒适系统获得2026 Automotive News PACE Award。技术方向从单一加热/通风功能转向可按车型和座位配置复用的局部热管理模块，有利于降低平台适配复杂度并提升能效。", source:"Lear", url:"https://www.lear.com/newsroom/lear-wins-2026-automotive-news-pace-award-for-modular-thermal-comfort-technologies" },
-  { id:74, company:"FORVIA", track:"智能座舱 / 跨行业趋势", type:"产品与技术", date:"2026-11-19", title:"FORVIA用视线选择与现有UWB硬件扩展座舱交互", summary:"Gaze & Select Cockpit Engine以视线选择屏幕图标、再用方向盘实体键确认；FORVIA HELLA的软件定义UWB感知则复用数字钥匙硬件扩展安全与便利功能。两项技术体现座舱创新正转向“软件复用既有硬件”和减少分心的多模态确认。", source:"FORVIA HELLA", url:"https://www.hella.com/en/Newsroom/Press-Releases/2026-11-19-FORVIA-Receives-Three-2026-Automotive-News-PACE-Pilot-Recognitions-9976/" }
+  { id:74, company:"FORVIA", track:"智能座舱 / 跨行业趋势", type:"产品与技术", date:"2026-11-19", title:"FORVIA用视线选择与现有UWB硬件扩展座舱交互", summary:"Gaze & Select Cockpit Engine以视线选择屏幕图标、再用方向盘实体键确认；FORVIA HELLA的软件定义UWB感知则复用数字钥匙硬件扩展安全与便利功能。两项技术体现座舱创新正转向“软件复用既有硬件”和减少分心的多模态确认。", source:"FORVIA HELLA", url:"https://www.hella.com/en/Newsroom/Press-Releases/2026-11-19-FORVIA-Receives-Three-2026-Automotive-News-PACE-Pilot-Recognitions-9976/" },
+  { id:75, company:"ENTEOR / FORVIA", track:"综合内饰 / 座椅", type:"经营与战略", date:"2026-11-30", title:"FORVIA完成内饰业务出售，ENTEOR独立运营", summary:"Apollo完成收购原FORVIA Interiors，独立公司ENTEOR拥有约3万名员工、56个主要工厂、10个研发中心和2025年约48亿欧元销售额。全球仪表板、门板和副仪表板竞争主体由FORVIA转为ENTEOR；FORVIA中国两家合资权益预计2027年上半年交割。", source:"ENTEOR / FORVIA", url:"https://www.enteor.com/about-us/newsroom/blog/company/enteor-launches-as-an-independent-global-leader-in-automotive-interiors/" },
+  { id:76, company:"安通林", track:"综合内饰", type:"产品与技术", date:"2026-12-10", title:"Antolin发布SculptLight智能表面照明体系", summary:"SculptLight把照明、表面、电子和交互整合为可规模化平台，包含投影信息、轮廓引导、2.5D/3D曲面像素照明等方案。标准化电子与柔性PCB兼顾开发速度、复杂曲面和成本，直接影响门板、副仪表板、饰板及扬声器罩设计。", source:"Antolin", url:"https://www.antolin.com/en/antolin-introduces-sculptlight-shaping-vehicle-interiors-through-light" },
+  { id:77, company:"Brose Sitech / Joyson", track:"座椅系统", type:"产品与技术", date:"2026-12-08", title:"第二代SlimSeat把超薄座椅与乘员约束系统共同开发", summary:"Brose、Brose Sitech与Joyson Safety展示第二代SlimSeat，将薄型座椅、灵活座舱、舒适性、气囊和安全带保护联合验证。大角度后倾与可变座舱使骨架、乘员姿态感知和约束算法必须从项目早期协同。", source:"Joyson Safety Systems", url:"https://www1.joysonsafety.com/en/medias/press-releases/jss-brose-brose-sitech-at-airbag-2026/" },
+  { id:78, company:"ZF LIFETEC", track:"座椅系统 / 跨行业趋势", type:"产品与技术", date:"2026-12-02", title:"加热安全带进入量产，热舒适扩展至约束系统", summary:"Heat Belt把加热导体织入安全带并在欧洲车企量产，工作温度约36—40℃且不影响收放和保护性能；第二代产品用算法结合环境、日照和空调状态调节热量。座椅热舒适将与方向盘、安全带及整车能耗协同开发。", source:"ZF LIFETEC", url:"https://press.zf.com/press/en/releases/release_112896.html" },
+  { id:79, company:"双英集团", track:"综合内饰 / 座椅", type:"业绩财报", date:"2026-10-29", title:"双英集团上市后披露首份三季报", summary:"双英集团已于8月19日在北交所上市。前三季度营业收入10.37亿元，同比增长12.12%；归母净利润0.53亿元，同比增长15.94%；经营现金流1.32亿元，由上年同期净流出转为净流入。", source:"双英集团2026年三季报", url:"https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12677902&stockid=920059" }
 ];
 
 const financialResults = [
@@ -120,10 +126,11 @@ const financialResults = [
   {company:"华域汽车", period:"2026 Q1-Q3", revenue:"1294.68亿元", growth:"-1.73%", profit:"归母净利 43.34亿元", profitMargin:"归母净利率 3.35%", profitGrowth:"-7.81%", cashFlow:"经营现金流 93.57亿元", overview:"收入总体稳定，Q3主业经营环比改善，但投资收益和行业价格压力令累计利润下降；经营现金流同比下降6.4%，仍保持较强现金生成能力。", strategy:"持续向智能座舱、电子电器和智能底盘配置资源，提升自主新能源与海外客户占比。", url:"https://www.hasco-group.com/IR/service.html"},
   {company:"继峰股份", period:"2026 Q1-Q3", revenue:"194.40亿元", growth:"+20.51%", profit:"归母净利 4.97亿元", profitMargin:"归母净利率 2.55%", profitGrowth:"+97.76%", cashFlow:"经营现金流 0.48亿元", overview:"乘用车整椅项目放量与格拉默整合推动收入和利润高增，但经营现金流同比下降93.6%，多基地SOP、库存和应收占用成为盈利兑现的关键约束。", strategy:"继续扩大完整座椅定点并提升格拉默协同，同时把项目爬坡质量和现金回收置于扩张同等优先级。", url:"https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/lastest/rptid/847214130578/index.phtml"},
   {company:"天成自控", period:"2026 Q1-Q3", revenue:"22.38亿元", growth:"+20.6%", profit:"归母净利 0.83亿元", profitMargin:"归母净利率 3.72%", profitGrowth:"+65.3%", cashFlow:"经营现金流 1.34亿元", overview:"乘用车与工程机械/商用车座椅订单增长推动收入和利润提升，但经营现金流同比下降53.2%，扩张中的资金占用需要继续观察。", strategy:"扩大乘用车整椅定点并巩固商用车、工程机械座椅，同时推进轻量化与航空座椅多元化。", url:"https://static.cninfo.com.cn/finalpage/2026-08-25/1225496793.PDF"},
+  {company:"双英集团", period:"2026 Q1-Q3", revenue:"10.37亿元", growth:"+12.12%", profit:"归母净利 0.53亿元", profitMargin:"归母净利率 5.10%", profitGrowth:"+15.94%", cashFlow:"经营现金流 1.32亿元", overview:"座椅和内外饰业务推动收入与利润增长，经营现金流由上年同期净流出转正；但扣非净利润同比下降1.96%，盈利改善仍包含非经常性收益影响。", strategy:"使用北交所募集资金推进新能源汽车座椅及重庆子公司项目，扩大多客户、多基地整椅与内外饰协同能力。", url:"https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12677902&stockid=920059"},
   {company:"常熟汽饰", period:"2026 Q1-Q3", revenue:"52.58亿元", growth:"+12.57%", profit:"归母净利 1.88亿元", profitMargin:"归母净利率 3.57%", profitGrowth:"-46.07%", cashFlow:"经营现金流 4.51亿元", overview:"新项目和工厂量产拉动收入，现金流由低基数显著改善；研发、产能爬坡费用及联营企业投资收益下降继续压制利润。", strategy:"扩大新能源客户与海外布局，提高新工厂利用率并改善联营业务贡献。", url:"https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/603035.phtml"},
   {company:"岱美股份", period:"2026 Q1-Q3", revenue:"46.01亿元", growth:"-4.04%", profit:"归母净利 6.21亿元", profitMargin:"归母净利率 13.49%", profitGrowth:"+39.55%", cashFlow:"经营现金流 7.01亿元", overview:"收入仍受需求和汇率扰动，归母利润增长继续包含上年墨西哥火灾低基数影响；经营现金流同比小幅下降3.3%，需关注扣非盈利趋势。", strategy:"推动顶棚业务放量、巩固遮阳板优势并提升墨西哥产能运营稳定性。", url:"https://money.finance.sina.com.cn/corp/go.php/vCB_AllBulletin/stockid/603730.phtml"},
   {company:"福赛科技", period:"2026 Q1-Q3", revenue:"12.74亿元", growth:"+0.49%", profit:"归母净利 0.99亿元", profitMargin:"归母净利率 7.74%", profitGrowth:"-7.58%", cashFlow:"经营现金流 0.62亿元", overview:"收入基本持平，但Q3利润下滑使累计利润转负增长；研发、管理和海外布局投入叠加回款减少，经营现金流同比下降66.8%。", strategy:"推进墨西哥产能和智能表面、功能件业务，同时强化回款与费用控制。", url:"https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12660790&stockid=301529"},
-  {company:"FORVIA", period:"2026 H1", revenue:"€10.51bn", growth:"-4.3%", profit:"经营利润 €632m", profitMargin:"经营利润率 6.0%", profitGrowth:"+1.6%", cashFlow:"净现金流 €432m", overview:"市场产量偏弱及中国客户结构拖累销售，但成本纪律与自助改善措施推动利润率和现金流提升。", strategy:"Interiors 出售预计四季度完成，继续执行 IGNITE、降本和降杠杆。", url:"https://www.forvia.com/en/investors/equity-investors-analyst/financial-results"},
+  {company:"FORVIA", period:"2026 H1", revenue:"€10.51bn", growth:"-4.3%", profit:"经营利润 €632m", profitMargin:"经营利润率 6.0%", profitGrowth:"+1.6%", cashFlow:"净现金流 €432m", overview:"市场产量偏弱及中国客户结构拖累销售，但成本纪律与自助改善措施推动利润率和现金流提升。", strategy:"已完成Interiors出售并用12亿欧元交易现金降债；后续资源聚焦座椅、电子等增长业务，内饰业务改由ENTEOR跟踪。", url:"https://www.globenewswire.com/en/news-release/2026/11/30/3412291/0/en/forvia-completes-sale-of-interiors-to-apollo-funds-strengthening-strategic-focus-and-financial-structure-net-debt-reduction-of-1-1-billion.html"},
   {company:"Antolin", period:"2026 H1", revenue:"€1.73bn", growth:"-11.0%", profit:"EBITDA €136m", profitMargin:"EBITDA率 7.8%", profitGrowth:"-18.6%", cashFlow:"现金生成 €11m", overview:"净利润由亏损转为5,640万欧元，但包含印度业务出售收益；座舱与门板业务在欧洲、亚洲承压，净债务仍为10.34亿欧元。", strategy:"维持全年34亿至35亿欧元收入指引，推进债务重组、工业布局调整，并扩大Technology Solutions高利润业务。", url:"https://www.antolin.com/en/antolin-first-half-net-profit-reaches-eu564-million-order-intake-doubles"},
   {company:"Adient", period:"FY2026", revenue:"$15.17bn", growth:"+4.4%", profit:"调整后 EBITDA $884m", profitMargin:"调整后 EBITDA率 5.8%", profitGrowth:"+0.3%", cashFlow:"自由现金流 $222m", overview:"全年销售增长、调整后EBITDA基本持平并实现正自由现金流；Q4录得GAAP净亏损，债务与区域竞争压力仍需关注。", strategy:"FY2027在收入略降情况下争取调整后EBITDA和利润率温和改善，继续去杠杆与精简资产负债表。", url:"https://www.adient.com/media/news/2026/11/04/adient-reports-fourth-quarter-and-full-year-2026-results-including-full-year-fcf-of-222m/"},
   {company:"Lear", period:"2026 Q3", revenue:"$5.77bn", growth:"+2.0%", profit:"核心经营利润 $256m", profitMargin:"核心利润率 4.4%", profitGrowth:"+6.0%", cashFlow:"经营现金流 $329m / FCF $158m", overview:"新业务、商业补偿和降本推动收入及核心利润增长，但工程与项目启动成本上升，自由现金流同比下降49%。", strategy:"扩大中国豪华电动车、BYD海外及印度完整座椅定点，以IDEA自动化和重组节省抵消产量压力。", url:"https://www.lear.com/de/newsroom/lear-reports-third-quarter-2026-results"},
@@ -131,7 +138,7 @@ const financialResults = [
   {company:"GRAMMER AG", period:"2026 9M", revenue:"€1.44bn", growth:"+3.5%", profit:"经营 EBIT €53.2m", profitMargin:"经营 EBIT率 3.7%", profitGrowth:"+6.6%", cashFlow:"自由现金流 -€7.1m", overview:"汽车与商用车业务均增长，APAC贡献突出，Top 10与重组措施改善累计盈利；但美洲收入下降、经营亏损扩大，项目爬坡和关税令Q3利润承压，现金流转负。", strategy:"全年收入目标维持约19亿欧元，经营EBIT指引由约8,000万欧元下调至约7,000万欧元，重点稳定美洲项目并继续效率改善。", url:"https://www.eqs-news.com/media/document/cb6238e2-be43-4cec-ae66-7c56b6a4c258/assets/DE0005895403-Q3-2026-EQ-E-00.pdf"}
 ];
 
-const financialDisclosureGaps = ["延锋","诺博","成航模塑","富诚","重庆平伟","广西双英","伊思灵豪森","卓骏控股","弗迪座椅体系","富卓汽车内饰","芜湖瑞泰","广州华智","郑州精益达","盈富圳边","福建九龙座椅","厦门金龙座椅","重庆赛帕斯","宣城托新","奥克伍德","吉安专精","佛山叶诚"];
+const financialDisclosureGaps = ["延锋","ENTEOR","诺博","成航模塑","富诚","重庆平伟","伊思灵豪森","卓骏控股","弗迪座椅体系","富卓汽车内饰","芜湖瑞泰","广州华智","郑州精益达","盈富圳边","福建九龙座椅","厦门金龙座椅","重庆赛帕斯","宣城托新","奥克伍德","吉安专精","佛山叶诚"];
 
 const audienceProfiles = {
   "销售": { en:"SALES", title:"技术、竞争环境和定点", description:"优先关注客户车型、竞争对手定点、量产技术、消费者偏好和可能改变报价策略的经营信号。", types:["客户与车型","消费者偏好","产品与技术","业绩财报","经营与战略","声学与座舱","新材料","年度报告","行业展会"] },
@@ -141,17 +148,17 @@ const audienceProfiles = {
 
 const audiencePriorities = {
   "销售": [
-    {level:"高", company:"继峰 / 天成自控", title:"本土座椅厂继续获得新定点与客户突破", why:"继峰福州新增约12.9亿元前排座椅项目，天成自控首次获得某客户座椅骨架项目，完整座椅与机构件两条竞争线同时扩张。", action:"按客户平台、SOP时间、前排/整椅/骨架范围拆分跟踪，并在报价中提前识别2027—2028年新增产能与供应商切换窗口。", newsId:71},
+    {level:"高", company:"ENTEOR / FORVIA", title:"全球内饰竞争主体完成拆分", why:"原FORVIA Interiors已成为独立公司ENTEOR，全球仪表板、门板和副仪表板客户关系转入新主体，而FORVIA继续聚焦座椅与电子。", action:"按客户、工厂和项目逐项更新竞争名录，特别区分ENTEOR全球资产、待交割中国合资权益与FORVIA座椅业务。", newsId:75},
     {level:"高", company:"隐藏式显示", title:"真材质表面开始承载隐形交互", why:"木饰面与OLED融合说明高端客户可能要求屏幕未启用时完全隐藏，并保留真实材料质感。", action:"联合显示、膜片和饰面伙伴准备隐藏显示样件，明确透过率、热管理和表面耐久边界。", newsId:49},
     {level:"中", company:"GRAMMER", title:"新项目投产成本正在侵蚀利润", why:"美洲项目7月投产后成本高于预期并触发全年盈利下调，反映新定点放量不等于即时盈利。", action:"在客户报价和项目评审中单列爬坡损失、关税与产能利用率敏感性。", newsId:47}
   ],
   "研发": [
-    {level:"高", company:"李尔 / FORVIA", title:"座椅热舒适与座舱交互转向模块化软件复用", why:"李尔把热舒适能力封装为可复用模块，FORVIA则以视线加实体确认并复用UWB数字钥匙硬件扩展功能，研发竞争由单项硬件转向平台化接口。", action:"建立热舒适模块和多模态交互的统一接口清单，验证能耗、误触、功能安全、材料兼容及跨车型复用边界。", newsId:73},
+    {level:"高", company:"Antolin / ZF / Brose", title:"功能表面、热舒适与乘员安全开始系统集成", why:"SculptLight把照明做进复杂曲面，Heat Belt把热舒适扩展到约束系统，SlimSeat则把薄型骨架与气囊安全联合开发。", action:"建立跨门板、座椅、安全带和电子控制的联合验证清单，补充光学、热管理、乘员姿态、碰撞与功能安全边界。", newsId:76},
     {level:"高", company:"Porsche / 消费者趋势", title:"跨车型一致体验取代单车型功能堆叠", why:"高端品牌把统一交互语言、AI语音、空间音频和OTA覆盖到四个车型系列，对硬件响应和品牌一致性提出更高要求。", action:"建立可跨平台复用的中控、门板和音频交互组件，同时保留材料、触感和灯光的品牌差异。", newsId:67},
     {level:"中", company:"智能表面", title:"无运动部件中控适配多种装饰材料", why:"触觉与视觉反馈可跨玻璃、陶瓷、金属、塑料和膜片部署，接口及表面工艺协同成为核心。", action:"建立多材料 HMI 的透光、触觉、耐久、误触与装配验证矩阵。", newsId:46}
   ],
   "管理层": [
-    {level:"高", company:"麦格纳", title:"头部供应商把AI竞争推进到制造运营层", why:"麦格纳不仅发布2030增长和利润率目标，还计划把数据、自动化和AI覆盖到约70%销售额对应工厂，规模化复制运营改善将成为新的成本门槛。", action:"把工厂数据连接率、自动化复制周期、SOP爬坡损失和AI改善收益纳入运营基准，避免只比较单项产品技术。", newsId:68},
+    {level:"高", company:"ENTEOR", title:"全球第一梯队内饰业务进入独立运营阶段", why:"ENTEOR以约48亿欧元销售额、56个工厂和10个研发中心独立运营，Apollo将推动成本纪律、运营改善和定向增长，竞争反应速度可能提高。", action:"把ENTEOR列为独立一级对手，重新建立其客户、基地、采购、报价和中国合资公司交割监控。", newsId:75},
     {level:"高", company:"座椅财务", title:"增长必须同时检验现金流与SOP质量", why:"继峰利润高增但经营现金流大幅下降，李尔现金流同比回落，安道拓和麦格纳则强调现金生成，行业分化正在扩大。", action:"统一用项目盈利、经营现金流、应收库存和SOP爬坡四项指标评估座椅扩张质量。", newsId:62},
     {level:"中", company:"GRAMMER", title:"累计增长掩盖Q3美洲项目压力", why:"前九个月收入和经营EBIT仍增长，但Q3盈利同比下降、自由现金流转负，美洲项目爬坡成本和关税已触发全年指引下调。", action:"把新项目SOP盈利、区域现金占用和关税暴露列为座椅业务管理层月度监控指标。", newsId:47}
   ]
@@ -170,6 +177,7 @@ const listedStocks = [
   { id:"foseal", name:"福赛科技", ticker:"301529.SZ", market:"深交所", currency:"CNY", quoteSymbol:"sz301529", source:"腾讯证券", sourceUrl:"https://gu.qq.com/sz301529/gp" },
   { id:"huayu", name:"华域汽车", ticker:"600741.SH", market:"上交所", currency:"CNY", quoteSymbol:"sh600741", source:"腾讯证券", sourceUrl:"https://gu.qq.com/sh600741/gp" },
   { id:"tenchen", name:"天成自控", ticker:"603085.SH", market:"上交所", currency:"CNY", quoteSymbol:"sh603085", source:"腾讯证券", sourceUrl:"https://gu.qq.com/sh603085/gp" },
+  { id:"shuangying", name:"双英集团", ticker:"920059.BJ", market:"北交所", currency:"CNY", quoteSymbol:"bj920059", source:"腾讯证券", sourceUrl:"https://gu.qq.com/bj920059/gp" },
   { id:"forvia", name:"FORVIA", ticker:"FRVIA.PA", market:"巴黎泛欧", currency:"EUR", source:"Euronext", sourceUrl:"https://live.euronext.com/en/product/equities/FR0000121147-XPAR" },
   { id:"adient", name:"安道拓", ticker:"ADNT.N", market:"纽约证交所", currency:"USD", quoteSymbol:"usADNT", source:"腾讯证券", sourceUrl:"https://gu.qq.com/usADNT/gp" },
   { id:"lear", name:"李尔", ticker:"LEA.N", market:"纽约证交所", currency:"USD", quoteSymbol:"usLEA", source:"腾讯证券", sourceUrl:"https://gu.qq.com/usLEA/gp" },
@@ -192,6 +200,7 @@ const fallbackQuotes = {
   huayu:{price:15.11, previous:14.79, change:0.32, percent:2.16, cap:476.37, date:"2026-10-23", trend:[14.98,15.18,15.38,15.15,15.55,15.61,15.56,15.47,15.59,15.70,15.43,14.85,14.79,15.11].slice(-10), cached:true}
   ,tenchen:{price:9.18, previous:8.97, change:0.21, percent:2.34, cap:36.45, date:"2026-10-28", trend:[9.88,9.79,9.71,9.50,9.22,9.42,9.43,8.97,9.18], cached:true}
   ,adient:{price:17.26, previous:16.86, change:0.40, percent:2.37, cap:13.30693, date:"2026-10-28", trend:[16.86,17.26], cached:true}
+  ,shuangying:{price:9.34, previous:9.44, change:-0.10, percent:-1.06, cap:14.74, date:"2026-12-11", trend:[9.44,9.34], cached:true}
 };
 
 function makeSparkPath(values=[]) {
@@ -317,7 +326,7 @@ function App() {
       </div>
       <div className="freshness">
         <div className="freshness-row"><span className="status-dot"></span><strong>近三个月竞争信号已更新</strong></div>
-        <div className="source-note">检索截至：2026-12-01 · 内部使用</div>
+        <div className="source-note">检索截至：2026-12-11 · 内部使用</div>
       </div>
     </header>
 
@@ -371,7 +380,7 @@ function App() {
         </div>
         <div className="panel stock-panel">
           <div className="panel-header"><div><h2 className="panel-title">股市综合看板</h2><div className="panel-hint">全部上市竞争对手 · 最近交易日或盘中行情 · 打开页面自动更新</div></div><div className="market-actions"><span className={`market-status ${marketSync}`}><span></span>{marketSync==="live"?"行情已同步":marketSync==="partial"?"部分行情已同步":marketSync==="cached"?"显示最近缓存":"正在同步行情"}</span><button className={`market-refresh ${marketSync==="syncing"?"loading":""}`} type="button" onClick={refreshMarketQuotes} disabled={marketSync==="syncing"} title="手动刷新最新行情" aria-label="手动刷新最新行情"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.34 5.66M20 5v6h-6"/></svg><span>{marketSync==="syncing"?"刷新中":"刷新"}</span></button></div></div>
-          <div className="stock-summary"><div><span>覆盖上市公司</span><strong>{listedStocks.length}</strong></div><div><span>A 股</span><strong>{listedStocks.filter(stock=>stock.currency==="CNY").length}</strong></div><div><span>海外市场</span><strong>{listedStocks.filter(stock=>stock.currency!=="CNY").length}</strong></div></div>
+          <div className="stock-summary"><div><span>覆盖上市公司</span><strong>{listedStocks.length}</strong></div><div><span>境内市场</span><strong>{listedStocks.filter(stock=>stock.currency==="CNY").length}</strong></div><div><span>海外市场</span><strong>{listedStocks.filter(stock=>stock.currency!=="CNY").length}</strong></div></div>
           <div className="stock-list" role="list">
             {listedStocks.map(stock=>{const quote=stockQuotes[stock.id]||{};const state=quote.percent>0?"up":quote.percent<0?"down":"pending";return <a className="stock-row" href={stock.sourceUrl} target="_self" key={stock.id} role="listitem" aria-label={`${stock.name} ${stock.ticker} 行情来源`}>
               <div className="stock-identity"><strong>{stock.name}</strong><span>{stock.ticker} · {stock.market}</span><em>{quote.date||"待同步"}{quote.cached?" · 最近缓存":""}</em></div>
@@ -381,11 +390,11 @@ function App() {
               <div className="stock-source">{stock.source} ↗</div>
             </a>})}
           </div>
-          <div className="stock-footnote">全部A股、李尔和麦格纳由腾讯证券公开行情在页面打开时同步；接口短暂不可用时显示浏览器最近缓存。FORVIA与GRAMMER AG使用欧洲交易所最近公开价格快照。列表按A股在前、海外市场在后排列；不同市场保留原交易币种，不做跨币种市值合计。</div>
+          <div className="stock-footnote">全部境内上市公司（含北交所双英集团）、李尔和麦格纳由腾讯证券公开行情在页面打开时同步；接口短暂不可用时显示浏览器最近缓存。FORVIA与GRAMMER AG使用欧洲交易所最近公开价格快照。列表按境内市场在前、海外市场在后排列；不同市场保留原交易币种，不做跨币种市值合计。</div>
         </div>
       </section>
 
-      <footer className="footer">当前竞争动态来自企业官网、监管披露、交易所/法定公告、政府项目公示及汽车内饰/座椅专业信息；检索窗口更新至 2026-12-01，公众号和行业转载仅作为发现线索，关键客户、产能与财务关系尽量交叉核验。正式财报按最新披露追溯，初步业绩与正式财报分开标注。股市行情在打开页面时自动请求最近数据，并保留最近完整交易日缓存。车型产量、客户配套量与市场份额模块按需求暂不显示。</footer>
+      <footer className="footer">当前竞争动态来自企业官网、监管披露、交易所/法定公告、政府项目公示及汽车内饰/座椅专业信息；检索窗口更新至 2026-12-11，公众号和行业转载仅作为发现线索，关键客户、产能与财务关系尽量交叉核验。正式财报按最新披露追溯，初步业绩与正式财报分开标注。股市行情在打开页面时自动请求最近数据，并保留最近完整交易日缓存。车型产量、客户配套量与市场份额模块按需求暂不显示。</footer>
     </main>
 
     <div className={`drawer-backdrop ${selected?"open":""}`} onClick={()=>setSelected(null)}></div>
