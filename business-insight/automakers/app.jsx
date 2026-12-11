@@ -6,7 +6,7 @@ const FINANCIALS = [
   {company:"蔚来",region:"中国新势力",period:"2026 Q3",revenue:"¥33.95bn",growth:"+55.8%",profit:"归母净亏损 ¥0.23bn",margin:"毛利率 17.2%",profitGrowth:"亏损收窄93.8%",cash:"经营现金流为正（金额未列）",view:"交付与产品组合推动收入和毛利增长；调整后经营利润与净利润为正，GAAP归母亏损大幅收窄。",url:"https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120102891_c.pdf",fresh:"2026-12-01"},
   {company:"理想汽车",region:"中国新势力",period:"2026 Q3",revenue:"¥28.83bn",growth:"+5.4%",profit:"净亏损 ¥0.31bn",margin:"毛利率 16.7%",profitGrowth:"亏损收窄50.4%",cash:"经营现金流 ¥3.23bn",view:"收入恢复同比增长，毛利率较二季度回升5.7个百分点，净亏损显著收窄且经营现金流转强。",url:"https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-announces-unaudited-third-quarter-2026-financial",fresh:"2026-11-25"},
   {company:"小鹏汽车",region:"中国新势力",period:"2026 Q3",revenue:"¥24.28bn",growth:"+19.1%",profit:"归母净亏损 ¥0.87bn",margin:"毛利率 18.9%",profitGrowth:"亏损扩大127.9%",cash:"季度现金流未披露",view:"收入同比增长、亏损环比收窄35.1%；毛利率环比下降1.8个百分点，现金头寸继续增加。",url:"https://ir.xiaopeng.com/news-releases/news-release-details/xpeng-reports-third-quarter-2026-unaudited-financial-results",fresh:"2026-11-16"},
-  {company:"宝马集团",region:"海外母公司",period:"2026 H1",revenue:"€62.27bn",growth:"-8.0%",profit:"税前利润 €4.05bn",margin:"税前利润率 6.5%",profitGrowth:"-29.4%",cash:"汽车业务自由现金流 €1.29bn",view:"中国需求和关税拖累盈利；库存上升令汽车业务自由现金流同比下降。",url:"https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2026/q2/BMW_Q2-2026-EN.pdf",fresh:"2026-07-30"},
+  {company:"宝马集团",region:"海外母公司",period:"2026 9M",revenue:"€92.72bn",growth:"-7.3%",profit:"税前利润 €6.13bn",margin:"税前利润率 6.6%",profitGrowth:"-23.9%",cash:"汽车业务自由现金流 €0.72bn",view:"欧洲与美国增长未能抵消中国销量下滑；前三季度汽车业务自由现金流同比下降73.1%。",url:"https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2026/q3/BMW-Group-Q3-26-Financial-Key-Information.pdf",fresh:"2026-11-04"},
   {company:"梅赛德斯-奔驰集团",region:"海外母公司",period:"2026 Q3",revenue:"€30.70bn",growth:"-4.4%",profit:"净利润 €1.52bn",margin:"净利率 5.0%*",profitGrowth:"+27.7%",cash:"工业业务自由现金流 €0.17bn",view:"报告EBIT受较低调整项推动增长，但调整后EBIT同比下降15%；中国市场与库存仍是主要压力。",url:"https://group.mercedes-benz.com/q3-2026/en/",fresh:"2026-10-28"},
   {company:"小米集团",region:"中国新势力",period:"2026 Q3",revenue:"¥107.24bn",growth:"-5.2%",profit:"调整后净利 ¥4.88bn",margin:"集团毛利率 20.2%",profitGrowth:"-56.8%",cash:"经营现金流 -¥23.03bn",view:"新能源车、AI及创新业务收入238.8亿元；集团经营现金流受库存增加影响转为净流出，集团指标不等同于汽车业务指标。",url:"https://ir.mi.com/static-files/e0d8d0c0-ee3e-40b3-9c2c-b31833e2abc9",fresh:"2026-11-24"}
 ];
@@ -78,14 +78,14 @@ const CORPORATE_UPDATES = {
   "比亚迪":{sales:"11月新能源车500,170辆；乘用车493,087辆；出口172,834辆",capital:"未见重大股权或融资变动",management:"未见核心高管重大变动",source:"2026-12-02",flags:["sales"]},
   "上汽集团":{sales:"11月整车439,097辆，同比-4.7%；新能源277,620辆，同比+32.6%",capital:"未见重大股权变动",management:"副总裁杨晓东辞职，11月6日起不再任职",source:"2026-12-01",flags:["sales","management"]},
   "吉利汽车":{sales:"11月销量312,237辆，同比+1%；新能源220,992辆；出口同比+155%",capital:"极氪私有化后已并入全资体系；持续披露关联交易",management:"安聪慧任董事长、淦家阅任CEO，李书福转任终身名誉主席",source:"2026-12-01",flags:["sales","capital","management"]},
-  "广汽集团":{sales:"10月销量143,687辆，同比-15.8%；新能源68,770辆，同比+46.4%",capital:"拟发行股份收购目标公司50%股权，并拟定增募集配套资金",management:"重大资产重组推进中，管理责任边界需持续跟踪",source:"2026-11-06",flags:["sales","capital"]},
-  "长安汽车":{sales:"10月销量233,239辆，同比-16.2%；新能源140,576辆，同比+18.0%",capital:"未见重大股权或融资变动",management:"未见核心高管重大变动",source:"2026-11-05",flags:["sales"]},
+  "广汽集团":{sales:"11月销量125,561辆，同比-30.1%；新能源68,862辆",capital:"拟转让广汽商贸物流51%股权，价格¥2.19bn；预计增厚归母净利约¥1.83bn",management:"重大资产重组推进中，管理责任边界需持续跟踪",source:"2026-12-05",flags:["sales","capital"]},
+  "长安汽车":{sales:"11月销量242,315辆，同比-14.7%；新能源144,695辆，同比+14.7%",capital:"未见重大股权或融资变动",management:"未见核心高管重大变动",source:"2026-12-03",flags:["sales"]},
   "长城汽车":{sales:"11月销量136,084辆，同比+2.2%；新能源54,241辆",capital:"未见重大股权或融资变动",management:"未见核心高管重大变动",source:"2026-12-02",flags:["sales"]},
-  "岚图汽车":{sales:"10月交付13,030辆",capital:"完成上市主体切换后，继续跟踪股份及融资变化",management:"未见核心高管重大变动",source:"2026-11-01",flags:["sales"]},
-  "北汽蓝谷":{sales:"10月销量32,502辆，同比+6.4%；1-10月195,878辆，同比+37.9%",capital:"北汽集团增持1,064万股，拟累计增持¥50m-100m",management:"未见核心高管重大变动",source:"2026-11-03",flags:["sales","capital"]},
+  "岚图汽车":{sales:"11月交付13,047辆；1-11月141,558辆，同比+5%",capital:"完成上市主体切换后，继续跟踪股份及融资变化",management:"未见核心高管重大变动",source:"2026-12-01",flags:["sales"]},
+  "北汽蓝谷":{sales:"11月销量48,007辆，同比+48.5%；1-11月243,885辆，同比+39.9%",capital:"北汽集团增持1,064万股，拟累计增持¥50m-100m",management:"未见核心高管重大变动",source:"2026-12-02",flags:["sales","capital"]},
   "赛力斯":{sales:"11月新能源车24,093辆，同比-56.4%",capital:"控股股东、董事高管及骨干完成增持，并持续推进股份回购",management:"核心管理层参与A/H股增持，治理绑定增强",source:"2026-12-01",flags:["sales","capital"]},
   "零跑汽车":{sales:"11月全球交付111,823辆，同比+59%；连续5月超10万辆",capital:"Stellantis仍为重要战略股东，海外合资架构持续扩张",management:"零跑国际任命Danilo Annese为CEO，9月1日起生效",source:"2026-12-01",flags:["sales","management"]},
-  "江淮汽车":{sales:"10月销量32,296辆，同比+2.5%；新能源乘用车1,663辆，同比-53.6%",capital:"持续实施集中竞价股份回购",management:"未见核心高管重大变动",source:"2026-11-07",flags:["sales","capital"]},
+  "江淮汽车":{sales:"11月销量31,834辆，同比-5.1%；新能源2,063辆，同比-37.5%",capital:"持续实施集中竞价股份回购",management:"未见核心高管重大变动",source:"2026-12-05",flags:["sales","capital"]},
   "奇瑞汽车":{sales:"11月销量274,851辆，同比+0.8%；新能源130,267辆；出口183,599辆",capital:"11月持续实施H股股份回购",management:"未见核心高管重大变动",source:"2026-12-01",flags:["sales","capital"]},
   "中国一汽":{sales:"集团未统一披露可比月度销量；红旗等品牌分散披露",capital:"非上市集团，未见重大资本结构公开变动",management:"未见集团核心高管重大变动",source:"持续监控",flags:[]},
   "大众汽车集团":{sales:"Q3全球交付188.53万辆，同比-14.3%；中国40.58万辆，同比-38.5%",capital:"未见控股结构重大变动",management:"Erika Rasch于10月1日就任集团人力资源董事",source:"2026-10-12",flags:["sales","management"]},
@@ -202,7 +202,7 @@ function App(){
  React.useEffect(()=>{try{const cached=JSON.parse(localStorage.getItem("vehicle-financial-market-quotes-v1")||"null");if(cached)setQuotes(current=>({...current,...cached}))}catch(error){}refreshMarketQuotes()},[refreshMarketQuotes]);
  const filtered=SORTED_STOCKS.filter(s=>scope==="全部"||(scope==="中国上市主体"&&CHINA_STOCK_NAMES.has(s.name))||(scope==="海外母公司"&&!CHINA_STOCK_NAMES.has(s.name)));
  return <div className="shell">
-  <header><div><div className="eyebrow">CHINA PASSENGER VEHICLE FINANCIAL DASHBOARD</div><h1>中国乘用车企业财报与资本市场看板</h1><p>中国本土车企 · 新势力 · 在华合资车企海外母公司</p></div><div className="meta"><strong><i></i>数据核验至 2026-12-01</strong><span>内部研究 · 原始披露可追溯</span></div></header>
+  <header><div><div className="eyebrow">CHINA PASSENGER VEHICLE FINANCIAL DASHBOARD</div><h1>中国乘用车企业财报与资本市场看板</h1><p>中国本土车企 · 新势力 · 在华合资车企海外母公司</p></div><div className="meta"><strong><i></i>数据核验至 2026-12-11</strong><span>内部研究 · 原始披露可追溯</span></div></header>
   <main>
    <section className="summary"><div><span>财报覆盖企业</span><strong>{SORTED_FINANCIALS.length}</strong></div><div><span>全部显示</span><strong>{SORTED_FINANCIALS.length}</strong></div><div><span>上市主体</span><strong>{SORTED_STOCKS.length}</strong></div><div><span>覆盖市场</span><strong>7</strong></div></section>
    <section className="panel"><div className="panel-head"><div><b>01</b><h2>最新业绩与财报关键指标</h2><p>财务、销量、资本与高管动态 · 醒目标记仅用于正式披露的重要变化</p></div><span>{SORTED_FINANCIALS.length} 家全部显示</span></div>
