@@ -309,14 +309,21 @@ function App() {
   },[refreshMarketQuotes]);
   const profile = audienceProfiles[audience];
   const filteredCompanies = companies;
-  const filteredNews = orderedNews;
-  const signalStructure = [
-    {name:"产品、技术与客户", value:filteredNews.filter(n=>["产品与技术","客户与车型","声学与座舱"].includes(n.type)).length},
-    {name:"业绩与经营战略", value:filteredNews.filter(n=>["业绩财报","年度报告","经营与战略"].includes(n.type)).length},
-    {name:"座椅定点与产能", value:filteredNews.filter(n=>["座椅系统","主机厂关联座椅","商用车座椅"].includes(n.track)).length},
-    {name:"新材料与表面", value:filteredNews.filter(n=>n.type==="新材料").length},
-    {name:"消费者偏好", value:filteredNews.filter(n=>n.type==="消费者偏好").length}
+  const [signalFilter, setSignalFilter] = React.useState(null);
+  const signalGroups = [
+    {name:"产品、技术与客户", matches:n=>["产品与技术","客户与车型","声学与座舱"].includes(n.type)},
+    {name:"业绩与经营战略", matches:n=>["业绩财报","年度报告","经营与战略"].includes(n.type)},
+    {name:"座椅定点与产能", matches:n=>["座椅系统","主机厂关联座椅","商用车座椅"].includes(n.track)},
+    {name:"新材料与表面", matches:n=>n.type==="新材料"},
+    {name:"消费者偏好", matches:n=>n.type==="消费者偏好"}
   ];
+  const signalStructure = signalGroups.map(group=>({...group, entries:orderedNews.filter(group.matches)})).map(group=>({...group,value:group.entries.length}));
+  const filteredNews = signalStructure.find(group=>group.name===signalFilter)?.entries ?? orderedNews;
+  const newsListRef = React.useRef(null);
+  function selectSignal(name) {
+    setSignalFilter(current=>current===name?null:name);
+    if (newsListRef.current) newsListRef.current.scrollTop = 0;
+  }
   const signalMax = Math.max(1, ...signalStructure.map(item=>item.value));
 
   return <div className="app-shell" data-screen-label="汽车内饰与座椅竞争情报总览">
@@ -351,13 +358,13 @@ function App() {
 
       <section className="grid-primary">
         <div className="panel">
-          <div className="panel-header"><div><h2 className="panel-title">最新竞争动态</h2><div className="panel-hint">按日期从新到旧排列 · 正式财报与初步业绩分开标注</div></div><span className="news-count">{filteredNews.length} 条</span></div>
-          <div className="news-list">{filteredNews.length ? filteredNews.map(item=><article className="news-item" key={item.id}><div><div className="news-company">{item.company}</div><span className="news-track">{item.track}</span></div><div><h3 className="news-title">{item.title}</h3><div className="news-summary">{item.summary}</div>{item.id===80&&<details style={{marginTop:8}}><summary style={{cursor:"pointer",color:"#23579b"}}>查看技术展现场图（4 张）</summary>{["杭州座椅技术交流展","七件核心机构件","四款整椅与应用场景","平台规格与接口匹配"].map((label,i)=><a key={label} href={"forvia-20261218/0"+(i?"-"+(i+1):"")+".webp"} target="_blank" rel="noreferrer"><img loading="lazy" alt={label} style={{width:"100%",height:"auto",display:"block",marginTop:8}} src={"forvia-20261218/0"+(i?"-"+(i+1):"")+".webp"}/></a>)}</details>}</div><div className="news-source"><span>{item.date}</span><a href={item.url} target="_blank" rel="noreferrer">{item.source} ↗</a>{item.background?.map(link=><a key={link.url} href={link.url} target="_blank" rel="noreferrer">{link.label} ↗</a>)}</div></article>) : <div className="empty-news">当前筛选没有匹配的动态</div>}</div>
+          <div className="panel-header"><div><h2 className="panel-title">最新竞争动态</h2><div className="panel-hint">按日期从新到旧排列 · 正式财报与初步业绩分开标注</div></div><span className="news-count" aria-live="polite">{signalFilter ? signalFilter+" · " : ""}{filteredNews.length} 条</span></div>
+          <div className="news-list" ref={newsListRef}>{filteredNews.length ? filteredNews.map(item=><article className="news-item" key={item.id}><div><div className="news-company">{item.company}</div><span className="news-track">{item.track}</span></div><div><h3 className="news-title">{item.title}</h3><div className="news-summary">{item.summary}</div>{item.id===80&&<details style={{marginTop:8}}><summary style={{cursor:"pointer",color:"#23579b"}}>查看技术展现场图（4 张）</summary>{["杭州座椅技术交流展","七件核心机构件","四款整椅与应用场景","平台规格与接口匹配"].map((label,i)=><a key={label} href={"forvia-20261218/0"+(i?"-"+(i+1):"")+".webp"} target="_blank" rel="noreferrer"><img loading="lazy" alt={label} style={{width:"100%",height:"auto",display:"block",marginTop:8}} src={"forvia-20261218/0"+(i?"-"+(i+1):"")+".webp"}/></a>)}</details>}</div><div className="news-source"><span>{item.date}</span><a href={item.url} target="_blank" rel="noreferrer">{item.source} ↗</a>{item.background?.map(link=><a key={link.url} href={link.url} target="_blank" rel="noreferrer">{link.label} ↗</a>)}</div></article>) : <div className="empty-news">当前筛选没有匹配的动态</div>}</div>
         </div>
         <div className="panel">
-          <div className="panel-header"><div><h2 className="panel-title">信号结构</h2><div className="panel-hint">已验证来源条目；座椅定点与产能为跨类型专题统计</div></div></div>
+          <div className="panel-header"><div><h2 className="panel-title">信号结构</h2><div className="panel-hint">点击分类筛选，再点取消；座椅定点与产能为跨类型专题统计</div></div>{signalFilter&&<button type="button" className="signal-reset" onClick={()=>selectSignal(null)}>查看全部</button>}</div>
           <div className="track-stack">
-            {signalStructure.map(item=><div className="track-row" key={item.name}><div className="track-row-head"><span>{item.name}</span><strong>{item.value}</strong></div><div className="track-bar"><div className="track-fill" style={{width:`${item.value/signalMax*100}%`}}></div></div></div>)}
+            {signalStructure.map(item=><button type="button" className="track-row signal-filter" key={item.name} aria-pressed={signalFilter===item.name} onClick={()=>selectSignal(item.name)}><span className="track-row-head"><span>{item.name}</span><strong>{item.value}</strong></span><span className="track-bar"><span className="track-fill" style={{width:`${item.value/signalMax*100}%`}}></span></span></button>)}
           </div>
         </div>
       </section>

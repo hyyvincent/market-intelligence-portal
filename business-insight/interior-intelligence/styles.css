@@ -172,6 +172,12 @@ a { color: inherit; }
 .track-row:last-child { border-bottom: 0; }
 .track-row-head { display: flex; justify-content: space-between; gap: 10px; font-size: 12px; }
 .track-bar { height: 6px; margin-top: 9px; background: #e9eef2; }
+.signal-filter { display: block; width: 100%; border: 0; border-bottom: 1px solid var(--line); background: transparent; padding-inline: 8px; text-align: left; font: inherit; color: inherit; cursor: pointer; }
+.signal-filter .track-bar, .signal-filter .track-fill { display: block; }
+.signal-filter:hover, .signal-filter[aria-pressed="true"] { background: #e8f2fa; }
+.signal-filter[aria-pressed="true"] .track-row-head { color: #005195; font-weight: 700; }
+.signal-filter:focus-visible, .signal-reset:focus-visible { outline: 2px solid #005195; outline-offset: 2px; }
+.signal-reset { border: 1px solid var(--line); border-radius: 6px; background: #fff; color: #005195; padding: 5px 8px; cursor: pointer; white-space: nowrap; }
 .track-fill { height: 100%; background: var(--blue); }
 .track-row:nth-child(2) .track-fill { background: var(--cyan); }
 .track-row:nth-child(3) .track-fill { background: #7b95a7; }
