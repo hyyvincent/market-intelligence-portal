@@ -38,6 +38,7 @@ const companies = [
 ];
 
 const news = [
+  { id:80, company:"佛吉亚 / FORVIA × 零跑汽车", track:"座椅系统", type:"产品与技术", date:"2026-12-18", title:"佛吉亚在杭州向零跑展示7件座椅机构件和4款整椅", summary:"7件机构件覆盖锁止、倾角、气动、驱动、滑轨和调角器六类能力。悬浮骨架、自适应魔型座椅、禅境行政舱、舒适云享舱分别展示骨架结构、自适应支撑、商务乘坐和长途休憩方案。双方在车型定义阶段交流平台规格、接口匹配、跨车型复用与联合开发，原文未披露车型定点、订单或量产安排。", source:"微信原文", url:"https://mp.weixin.qq.com/s/rb3D38IGjBB94zVQhKP4FQ" },
   { id:1, company:"延锋", track:"综合内饰", type:"产品与技术", date:"2026-07-08", title:"XiM27 全场景智能座舱平台发布", summary:"可量产的多功能 MPV 座舱整合集中式电子架构、生成式 AI、可重构座椅与多场景空间，是整舱集成与中控交互的重要竞争信号。", source:"延锋官网", url:"https://www.yanfeng.com/cn/yanfengzhengshifabu-xim27keliangchandequanchangjingzhinengzuocangpingtai" },
   { id:2, company:"行业", track:"综合内饰", type:"新材料", date:"2026-07-01", title:"Bcomp 为 BMW M Neue Klasse 概念车提供生物复合材料", summary:"天然纤维高性能复合材料进入内外饰概念验证，反映轻量化、低碳材料和可见纹理表面的结合趋势。", source:"Automotive Interiors World", url:"https://www.automotiveinteriorsworld.com/news/materials/bcomp-supplies-biocomposites-for-bmw-m-concept-neue-klasse.html" },
   { id:3, company:"行业", track:"综合内饰", type:"行业展会", date:"2026-06-26", title:"Sekisui 展示下一代汽车内饰材料与表面技术", summary:"Automotive Interiors Expo 2026 重点关注材料触感、表面装饰、循环利用与面向量产的内饰工艺。", source:"Automotive Interiors World", url:"https://www.automotiveinteriorsworld.com/news/materials" },
@@ -149,7 +150,7 @@ const audienceProfiles = {
 const audiencePriorities = {
   "销售": [
     {level:"高", company:"ENTEOR / FORVIA", title:"全球内饰竞争主体完成拆分", why:"原FORVIA Interiors已成为独立公司ENTEOR，全球仪表板、门板和副仪表板客户关系转入新主体，而FORVIA继续聚焦座椅与电子。", action:"按客户、工厂和项目逐项更新竞争名录，特别区分ENTEOR全球资产、待交割中国合资权益与FORVIA座椅业务。", newsId:75},
-    {level:"高", company:"隐藏式显示", title:"真材质表面开始承载隐形交互", why:"木饰面与OLED融合说明高端客户可能要求屏幕未启用时完全隐藏，并保留真实材料质感。", action:"联合显示、膜片和饰面伙伴准备隐藏显示样件，明确透过率、热管理和表面耐久边界。", newsId:49},
+    {level:"高", company:"佛吉亚 / 零跑", title:"佛吉亚在车型定义阶段展示座椅平台", why:"佛吉亚把7件机构件与4款整椅一起展示，让零跑产品和采购团队同时评估平台复用与乘坐体验。尚未披露定点。", action:"跟进零跑新平台的接口和询价时间，准备跨车型复用方案及噪声、耐久、成本对比。", newsId:80},
     {level:"中", company:"GRAMMER", title:"新项目投产成本正在侵蚀利润", why:"美洲项目7月投产后成本高于预期并触发全年盈利下调，反映新定点放量不等于即时盈利。", action:"在客户报价和项目评审中单列爬坡损失、关税与产能利用率敏感性。", newsId:47}
   ],
   "研发": [
@@ -326,7 +327,7 @@ function App() {
       </div>
       <div className="freshness">
         <div className="freshness-row"><span className="status-dot"></span><strong>近三个月竞争信号已更新</strong></div>
-        <div className="source-note">检索截至：2026-12-11 · 内部使用</div>
+        <div className="source-note">检索截至：2026-12-11 · 专项补充：2026-12-18 · 内部使用</div>
       </div>
     </header>
 
@@ -350,7 +351,7 @@ function App() {
       <section className="grid-primary">
         <div className="panel">
           <div className="panel-header"><div><h2 className="panel-title">最新竞争动态</h2><div className="panel-hint">已按{audience}视角的重要度排序 · 正式财报与初步业绩分开标注</div></div><span className="news-count">{filteredNews.length} 条</span></div>
-          <div className="news-list">{filteredNews.length ? filteredNews.map(item=><article className="news-item" key={item.id}><div><div className="news-company">{item.company}</div><span className="news-track">{item.track}</span></div><div><h3 className="news-title">{item.title}</h3><div className="news-summary">{item.summary}</div></div><div className="news-source"><span>{item.date}</span><a href={item.url} target="_blank" rel="noreferrer">{item.source} ↗</a></div></article>) : <div className="empty-news">当前筛选没有匹配的动态</div>}</div>
+          <div className="news-list">{filteredNews.length ? filteredNews.map(item=><article className="news-item" key={item.id}><div><div className="news-company">{item.company}</div><span className="news-track">{item.track}</span></div><div><h3 className="news-title">{item.title}</h3><div className="news-summary">{item.summary}</div>{item.id===80&&<details style={{marginTop:8}}><summary style={{cursor:"pointer",color:"#23579b"}}>查看技术展现场图（4 张）</summary>{["杭州座椅技术交流展","七件核心机构件","四款整椅与应用场景","平台规格与接口匹配"].map((label,i)=><a key={label} href={"forvia-20261218/0"+(i?"-"+(i+1):"")+".webp"} target="_blank" rel="noreferrer"><img loading="lazy" alt={label} style={{width:"100%",height:"auto",display:"block",marginTop:8}} src={"forvia-20261218/0"+(i?"-"+(i+1):"")+".webp"}/></a>)}</details>}</div><div className="news-source"><span>{item.date}</span><a href={item.url} target="_blank" rel="noreferrer">{item.source} ↗</a></div></article>) : <div className="empty-news">当前筛选没有匹配的动态</div>}</div>
         </div>
         <div className="panel">
           <div className="panel-header"><div><h2 className="panel-title">信号结构</h2><div className="panel-hint">已验证来源条目；座椅定点与产能为跨类型专题统计</div></div></div>
@@ -394,7 +395,7 @@ function App() {
         </div>
       </section>
 
-      <footer className="footer">当前竞争动态来自企业官网、监管披露、交易所/法定公告、政府项目公示及汽车内饰/座椅专业信息；检索窗口更新至 2026-12-11，公众号和行业转载仅作为发现线索，关键客户、产能与财务关系尽量交叉核验。正式财报按最新披露追溯，初步业绩与正式财报分开标注。股市行情在打开页面时自动请求最近数据，并保留最近完整交易日缓存。车型产量、客户配套量与市场份额模块按需求暂不显示。</footer>
+      <footer className="footer">当前竞争动态来自企业官网、监管披露、交易所/法定公告、政府项目公示及汽车内饰/座椅专业信息；检索窗口更新至 2026-12-11，另补充12月18日零跑与佛吉亚技术展（据用户提供的微信原文），技术交流不代表项目定点，关键客户、产能与财务关系尽量交叉核验。正式财报按最新披露追溯，初步业绩与正式财报分开标注。股市行情在打开页面时自动请求最近数据，并保留最近完整交易日缓存。车型产量、客户配套量与市场份额模块按需求暂不显示。</footer>
     </main>
 
     <div className={`drawer-backdrop ${selected?"open":""}`} onClick={()=>setSelected(null)}></div>
