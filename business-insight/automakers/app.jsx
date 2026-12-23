@@ -61,7 +61,7 @@ const CASH_RESERVES = {
   "特斯拉":"现金、现金等价物及短期投资 $45.45bn",
   "宝马集团":"汽车业务净金融资产 €42.65bn",
   "吉利汽车":"银行结余及现金 ¥59.36bn",
-  "梅赛德斯-奔驰集团":"工业业务净流动性 €30.43bn",
+  "梅赛德斯-奔驰集团":"工业业务净流动性 €31.0bn",
   "丰田汽车":"现金及现金等价物 ¥9.48tn",
   "本田汽车":"现金及现金等价物 ¥5.50tn",
   "日产汽车":"现金及现金等价物 ¥2.35tn",
@@ -71,27 +71,27 @@ const CASH_RESERVES = {
   "雷诺集团":"汽车业务净现金 €6.57bn"
 };
 const CORPORATE_UPDATES = {
-  "理想汽车":{sales:"11月交付45,250辆；累计交付190.79万辆",capital:"芯片业务宣布股权融资",management:"未见核心高管重大变动",source:"2026-12-01",flags:["sales","capital"]},
-  "蔚来":{sales:"11月交付34,323辆；1-11月368,870辆，同比+32.7%",capital:"吉利以换电资产+¥0.64bn认购蔚来能源；蔚来中国拟持浩瀚能源10%",management:"未见核心高管重大变动",source:"2026-12-01",flags:["sales","capital"]},
+  "理想汽车":{sales:"11月交付45,250辆；累计交付190.79万辆",capital:"董事王兴12月1-10日减持1,866.82万股，套现约HK$0.83bn",management:"未见核心高管重大变动",source:"2026-12-14",flags:["sales","capital"]},
+  "蔚来":{sales:"11月交付34,323辆；1-11月368,870辆，同比+32.7%",capital:"吉利入股蔚来能源30%；拟参与纯电研发合营企业并持股20%",management:"未见核心高管重大变动",source:"2026-12-10",flags:["sales","capital"]},
   "小米集团":{sales:"11月交付超50,000辆，连续两月超5万辆",capital:"年初至11月19日回购4.315亿股，金额约HK$13.1bn",management:"未见核心高管重大变动",source:"2026-12-01",flags:["sales","capital"]},
   "小鹏汽车":{sales:"11月交付60,041辆，同比+63%、环比+20%，创月度新高",capital:"未见重大股权或融资变动",management:"未见核心高管重大变动",source:"2026-11-30",flags:["sales"]},
   "比亚迪":{sales:"11月新能源车500,170辆；乘用车493,087辆；出口172,834辆",capital:"未见重大股权或融资变动",management:"未见核心高管重大变动",source:"2026-12-02",flags:["sales"]},
   "上汽集团":{sales:"11月整车439,097辆，同比-4.7%；新能源277,620辆，同比+32.6%",capital:"未见重大股权变动",management:"副总裁杨晓东辞职，11月6日起不再任职",source:"2026-12-01",flags:["sales","management"]},
   "吉利汽车":{sales:"11月销量312,237辆，同比+1%；新能源220,992辆；出口同比+155%",capital:"极氪私有化后已并入全资体系；持续披露关联交易",management:"安聪慧任董事长、淦家阅任CEO，李书福转任终身名誉主席",source:"2026-12-01",flags:["sales","capital","management"]},
   "广汽集团":{sales:"11月销量125,561辆，同比-30.1%；新能源68,862辆",capital:"拟转让广汽商贸物流51%股权，价格¥2.19bn；预计增厚归母净利约¥1.83bn",management:"重大资产重组推进中，管理责任边界需持续跟踪",source:"2026-12-05",flags:["sales","capital"]},
-  "长安汽车":{sales:"11月销量242,315辆，同比-14.7%；新能源144,695辆，同比+14.7%",capital:"未见重大股权或融资变动",management:"未见核心高管重大变动",source:"2026-12-03",flags:["sales"]},
+  "长安汽车":{sales:"11月销量242,315辆，同比-14.7%；新能源144,695辆，同比+14.7%",capital:"未见重大股权或融资变动",management:"赵非任董事长，叶沛任总裁；朱华荣辞任公司全部职务",source:"2026-12-03",flags:["sales","management"]},
   "长城汽车":{sales:"11月销量136,084辆，同比+2.2%；新能源54,241辆",capital:"未见重大股权或融资变动",management:"未见核心高管重大变动",source:"2026-12-02",flags:["sales"]},
   "岚图汽车":{sales:"11月交付13,047辆；1-11月141,558辆，同比+5%",capital:"完成上市主体切换后，继续跟踪股份及融资变化",management:"未见核心高管重大变动",source:"2026-12-01",flags:["sales"]},
   "北汽蓝谷":{sales:"11月销量48,007辆，同比+48.5%；1-11月243,885辆，同比+39.9%",capital:"北汽集团增持1,064万股，拟累计增持¥50m-100m",management:"未见核心高管重大变动",source:"2026-12-02",flags:["sales","capital"]},
   "赛力斯":{sales:"11月新能源车24,093辆，同比-56.4%",capital:"控股股东、董事高管及骨干完成增持，并持续推进股份回购",management:"核心管理层参与A/H股增持，治理绑定增强",source:"2026-12-01",flags:["sales","capital"]},
   "零跑汽车":{sales:"11月全球交付111,823辆，同比+59%；连续5月超10万辆",capital:"Stellantis仍为重要战略股东，海外合资架构持续扩张",management:"零跑国际任命Danilo Annese为CEO，9月1日起生效",source:"2026-12-01",flags:["sales","management"]},
-  "江淮汽车":{sales:"11月销量31,834辆，同比-5.1%；新能源2,063辆，同比-37.5%",capital:"持续实施集中竞价股份回购",management:"未见核心高管重大变动",source:"2026-12-05",flags:["sales","capital"]},
-  "奇瑞汽车":{sales:"11月销量274,851辆，同比+0.8%；新能源130,267辆；出口183,599辆",capital:"11月持续实施H股股份回购",management:"未见核心高管重大变动",source:"2026-12-01",flags:["sales","capital"]},
+  "江淮汽车":{sales:"11月销量31,834辆，同比-5.1%；尊界V800召回或影响部分车型销售",capital:"拟参与纯电研发合营企业并持股19%",management:"未见核心高管重大变动",source:"2026-12-19",flags:["sales","capital"]},
+  "奇瑞汽车":{sales:"11月销量274,851辆，同比+0.8%；新能源130,267辆；出口183,599辆",capital:"11月持续回购H股；拟参与纯电研发合营企业并持股20%",management:"未见核心高管重大变动",source:"2026-12-10",flags:["sales","capital"]},
   "中国一汽":{sales:"集团未统一披露可比月度销量；红旗等品牌分散披露",capital:"非上市集团，未见重大资本结构公开变动",management:"未见集团核心高管重大变动",source:"持续监控",flags:[]},
   "大众汽车集团":{sales:"Q3全球交付188.53万辆，同比-14.3%；中国40.58万辆，同比-38.5%",capital:"未见控股结构重大变动",management:"Erika Rasch于10月1日就任集团人力资源董事",source:"2026-10-12",flags:["sales","management"]},
   "特斯拉":{sales:"Q3全球交付486,532辆；产量464,391辆",capital:"未见控股结构重大变动",management:"未见核心高管重大变动",source:"2026-10-21",flags:["sales"]},
   "宝马集团":{sales:"Q3全球交付551,072辆，同比-6.3%；中国114,355辆，同比-24.8%",capital:"未见控股结构重大变动",management:"未见核心高管重大变动",source:"2026-10-14",flags:["sales"]},
-  "梅赛德斯-奔驰集团":{sales:"最近季度全球销量待Q3正式报告确认；高端车需求承压",capital:"未见控股结构重大变动",management:"未见核心高管重大变动",source:"2026-10",flags:[]},
+  "梅赛德斯-奔驰集团":{sales:"Q3乘用车销量407,232辆，同比-8%；Vans 84,421辆，同比+1%",capital:"未见控股结构重大变动",management:"未见核心高管重大变动",source:"2026-10-28",flags:["sales"]},
   "通用汽车":{sales:"Q3中国销量超358,000辆，新能源占比首次超过60%",capital:"完成$6bn回购后，新批准$20bn多年期股份回购授权",management:"未见核心高管重大变动",source:"2026-10-20",flags:["sales","capital"]},
   "福特汽车":{sales:"Q3销量待与公司正式发布统一口径",capital:"未见控股结构重大变动",management:"未见核心高管重大变动",source:"2026-10",flags:[]},
   "丰田汽车":{sales:"上半财年全球销量增长；中国业务仍需结合区域披露观察",capital:"未见控股结构重大变动",management:"公布2027年1月组织与高管调整，新设Toyota Robotics等组织",source:"2026-11-05",flags:["management"]},
@@ -202,7 +202,7 @@ function App(){
  React.useEffect(()=>{try{const cached=JSON.parse(localStorage.getItem("vehicle-financial-market-quotes-v1")||"null");if(cached)setQuotes(current=>({...current,...cached}))}catch(error){}refreshMarketQuotes()},[refreshMarketQuotes]);
  const filtered=SORTED_STOCKS.filter(s=>scope==="全部"||(scope==="中国上市主体"&&CHINA_STOCK_NAMES.has(s.name))||(scope==="海外母公司"&&!CHINA_STOCK_NAMES.has(s.name)));
  return <div className="shell">
-  <header><div><div className="eyebrow">CHINA PASSENGER VEHICLE FINANCIAL DASHBOARD</div><h1>中国乘用车企业财报与资本市场看板</h1><p>中国本土车企 · 新势力 · 在华合资车企海外母公司</p></div><div className="meta"><strong><i></i>数据核验至 2026-12-11</strong><span>内部研究 · 原始披露可追溯</span></div></header>
+  <header><div><div className="eyebrow">CHINA PASSENGER VEHICLE FINANCIAL DASHBOARD</div><h1>中国乘用车企业财报与资本市场看板</h1><p>中国本土车企 · 新势力 · 在华合资车企海外母公司</p></div><div className="meta"><strong><i></i>数据核验至 2026-12-23</strong><span>内部研究 · 原始披露可追溯</span></div></header>
   <main>
    <section className="summary"><div><span>财报覆盖企业</span><strong>{SORTED_FINANCIALS.length}</strong></div><div><span>全部显示</span><strong>{SORTED_FINANCIALS.length}</strong></div><div><span>上市主体</span><strong>{SORTED_STOCKS.length}</strong></div><div><span>覆盖市场</span><strong>7</strong></div></section>
    <section className="panel"><div className="panel-head"><div><b>01</b><h2>最新业绩与财报关键指标</h2><p>财务、销量、资本与高管动态 · 醒目标记仅用于正式披露的重要变化</p></div><span>{SORTED_FINANCIALS.length} 家全部显示</span></div>
