@@ -165,7 +165,10 @@ const audiencePriorities = {
   ]
 };
 
-const signalItems = [...news].sort((a,b)=>b.date.localeCompare(a.date)).slice(0,3);
+const orderedNews = [...news].sort((a,b)=>b.date.localeCompare(a.date)||b.id-a.id);
+const signalItems = orderedNews.slice(0,3);
+const releaseDate = "2026-12-23";
+const latestNewsDate = orderedNews[0]?.date || "暂无";
 const productColumns = ["副仪表板","门板","乘用车座椅","商用车座椅","座椅扶手","金属扬声器罩","新材料"];
 
 const listedStocks = [
@@ -308,7 +311,7 @@ function App() {
   },[refreshMarketQuotes]);
   const profile = audienceProfiles[audience];
   const filteredCompanies = companies;
-  const filteredNews = [...news].sort((a,b)=>{const ar=profile.types.indexOf(a.type),br=profile.types.indexOf(b.type);return (ar<0?999:ar)-(br<0?999:br)||b.date.localeCompare(a.date)});
+  const filteredNews = orderedNews;
   const signalStructure = [
     {name:"产品、技术与客户", value:filteredNews.filter(n=>["产品与技术","客户与车型","声学与座舱"].includes(n.type)).length},
     {name:"业绩与经营战略", value:filteredNews.filter(n=>["业绩财报","年度报告","经营与战略"].includes(n.type)).length},
@@ -327,7 +330,7 @@ function App() {
       </div>
       <div className="freshness">
         <div className="freshness-row"><span className="status-dot"></span><strong>近三个月竞争信号已更新</strong></div>
-        <div className="source-note">检索截至：2026-12-11 · 专项补充：2026-12-18 · 内部使用</div>
+        <div className="source-note">发布日期：{releaseDate} · 内部使用</div>
       </div>
     </header>
 
@@ -350,7 +353,7 @@ function App() {
 
       <section className="grid-primary">
         <div className="panel">
-          <div className="panel-header"><div><h2 className="panel-title">最新竞争动态</h2><div className="panel-hint">已按{audience}视角的重要度排序 · 正式财报与初步业绩分开标注</div></div><span className="news-count">{filteredNews.length} 条</span></div>
+          <div className="panel-header"><div><h2 className="panel-title">最新竞争动态</h2><div className="panel-hint">按日期从新到旧排列 · 正式财报与初步业绩分开标注</div></div><span className="news-count">{filteredNews.length} 条</span></div>
           <div className="news-list">{filteredNews.length ? filteredNews.map(item=><article className="news-item" key={item.id}><div><div className="news-company">{item.company}</div><span className="news-track">{item.track}</span></div><div><h3 className="news-title">{item.title}</h3><div className="news-summary">{item.summary}</div>{item.id===80&&<details style={{marginTop:8}}><summary style={{cursor:"pointer",color:"#23579b"}}>查看技术展现场图（4 张）</summary>{["杭州座椅技术交流展","七件核心机构件","四款整椅与应用场景","平台规格与接口匹配"].map((label,i)=><a key={label} href={"forvia-20261218/0"+(i?"-"+(i+1):"")+".webp"} target="_blank" rel="noreferrer"><img loading="lazy" alt={label} style={{width:"100%",height:"auto",display:"block",marginTop:8}} src={"forvia-20261218/0"+(i?"-"+(i+1):"")+".webp"}/></a>)}</details>}</div><div className="news-source"><span>{item.date}</span><a href={item.url} target="_blank" rel="noreferrer">{item.source} ↗</a></div></article>) : <div className="empty-news">当前筛选没有匹配的动态</div>}</div>
         </div>
         <div className="panel">
@@ -395,7 +398,7 @@ function App() {
         </div>
       </section>
 
-      <footer className="footer">当前竞争动态来自企业官网、监管披露、交易所/法定公告、政府项目公示及汽车内饰/座椅专业信息；检索窗口更新至 2026-12-11，另补充12月18日零跑与佛吉亚技术展（据用户提供的微信原文），技术交流不代表项目定点，关键客户、产能与财务关系尽量交叉核验。正式财报按最新披露追溯，初步业绩与正式财报分开标注。股市行情在打开页面时自动请求最近数据，并保留最近完整交易日缓存。车型产量、客户配套量与市场份额模块按需求暂不显示。</footer>
+      <footer className="footer">发布日期：{releaseDate}。当前竞争动态来自企业官网、监管披露、交易所/法定公告、政府项目公示及汽车内饰/座椅专业信息；最新动态：{latestNewsDate}。全面检索截至 2026-12-11，另补充12月18日零跑与佛吉亚技术展（据用户提供的微信原文），技术交流不代表项目定点，关键客户、产能与财务关系尽量交叉核验。正式财报按最新披露追溯，初步业绩与正式财报分开标注。股市行情在打开页面时自动请求最近数据，并保留最近完整交易日缓存。车型产量、客户配套量与市场份额模块按需求暂不显示。</footer>
     </main>
 
     <div className={`drawer-backdrop ${selected?"open":""}`} onClick={()=>setSelected(null)}></div>
