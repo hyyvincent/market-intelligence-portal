@@ -133,7 +133,7 @@
       <h1>China Passenger Vehicle Sales Forecast Dashboard</h1>
       <div class="subtitle">Interactive view of model sales and propulsion mix, 2025-2031</div>
     </div>
-    <div class="source" id="sourceNote">Source: Gasgoo Passenger Vehicles Sales Forecast - December 2026, sheet “PV Sales Forecast”. Unit: wholesale volume. Data release: 2026-12-23.</div>
+    <div class="source" id="sourceNote">Data release: 2026-12-23.</div>
   </header>
   <main>
     <section class="filters">
@@ -344,7 +344,7 @@
       const version = selected("versionSelector");
       raw = datasets[version] || [];
       const info = VERSION_INFO[version];
-      get("sourceNote").textContent = `Source: Gasgoo Passenger Vehicles Sales Forecast - ${version}, sheet “PV Sales Forecast”. Unit: wholesale volume. Data release: ${info.releaseDate}.`;
+      get("sourceNote").textContent = `Data release: ${info.releaseDate}.`;
       populateFilters();
       resetFilters();
       render();
