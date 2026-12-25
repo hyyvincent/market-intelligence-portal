@@ -26,7 +26,7 @@
   </style>
 </head>
 <body>
-<header><div><h1>China Passenger Vehicle Monthly Sales Update</h1><div class="subtitle" id="subtitle">Monthly sales trend for 2025–2026</div></div></header>
+<header><div><h1>China Passenger Vehicle Monthly Sales Update</h1><div class="subtitle" id="subtitle">Monthly sales trend for 2025–2026</div></div><div class="source" id="source"></div></header>
 <main>
   <section class="filters">
     <div class="control"><label>Sales Group</label><select id="group"></select></div>
@@ -90,6 +90,7 @@ function filtered(skip=""){const q=document.getElementById("search").value.trim(
 function actualSum(row,year){return ACTUAL_MONTHS.reduce((a,m)=>a+(+row[key(year,m)]||0),0)}
 function periodSum(rows,year){return ACTUAL_MONTHS.reduce((total,m)=>total+sum(rows,key(year,m)),0)}
 function setStaticLabels(){
+  document.getElementById("source").textContent=`Forecast · release: ${META.release} · last actual: ${META.last_actual}`;
   document.getElementById("subtitle").textContent=`Monthly sales trend for 2025–2026 · ${ACTUAL_LABEL} actual / ${LAST_ACTUAL_MONTH<12?`forecast from ${MONTH_LONG[LAST_ACTUAL_MONTH]}`:"full-year actual"}`;
   document.getElementById("ytdLabel").textContent=ACTUAL_VOLUME_LABEL;
   document.getElementById("ytdVsLabel").textContent=`vs. ${PRIOR_ACTUAL_LABEL}`;
